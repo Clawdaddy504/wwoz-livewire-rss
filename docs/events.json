@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-11-29T17:49:35.726846+00:00",
-  "count": 72,
+  "generated_at": "2026-11-30T00:12:32.221914+00:00",
+  "count": 73,
   "events": [
     {
       "id": "deb2b623a8c22744589226c16ad2c9156b94a79c",
@@ -723,6 +723,18 @@
       "time_text": "9:00pm",
       "start": "2026-11-29T21:00:00+00:00",
       "description": "Venue: Snug Harbor | Date: Sunday, November 29 | Time: 9:00pm"
+    },
+    {
+      "id": "3ff96f05b2c23a8e1bf15a528bfc49c8b60a810f",
+      "source": "wwoz",
+      "title": "After Black Friday Market ft. Live Music by Jhane + The Yisrael Family",
+      "venue": "Special Venue",
+      "venue_url": "https://www.wwoz.org/organizations/special-venue",
+      "event_url": "https://www.wwoz.org/events/1418416",
+      "date_text": "Sunday, November 29",
+      "time_text": "1:00pm",
+      "start": "2026-11-29T13:00:00+00:00",
+      "description": "Venue: Special Venue | Date: Sunday, November 29 | Time: 1:00pm"
     },
     {
       "id": "d103b03fae180a5777b58453fda02207bcad7636",

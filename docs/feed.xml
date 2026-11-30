@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:49:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:12:32 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>Jeff Chaz Blues Band — 30/90</title>
@@ -426,6 +426,13 @@
 <guid isPermaLink="false">5612644cbbe9dbe3905b4597b4077afb9573896d</guid>
 <description>Venue: Snug Harbor | Date: Sunday, November 29 | Time: 9:00pm</description>
 <pubDate>Sun, 29 Nov 2026 21:00:00 +0000</pubDate>
+</item>
+<item>
+<title>After Black Friday Market ft. Live Music by Jhane + The Yisrael Family — Special Venue</title>
+<link>https://www.wwoz.org/events/1418416</link>
+<guid isPermaLink="false">3ff96f05b2c23a8e1bf15a528bfc49c8b60a810f</guid>
+<description>Venue: Special Venue | Date: Sunday, November 29 | Time: 1:00pm</description>
+<pubDate>Sun, 29 Nov 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Jacky Blaire &amp; The Hot Biscuits — Spotted Cat</title>
