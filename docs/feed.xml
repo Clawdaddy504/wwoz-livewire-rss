@@ -5,301 +5,448 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 16:02:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 15:06:22 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
-<title>Dave Hammer — 21st Amendment</title>
-<link>https://www.wwoz.org/events/1417971</link>
-<guid isPermaLink="false">fdb722e2d21d9054e9d0659b1335cdf837505050</guid>
-<description>Venue: 21st Amendment | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>James Beaumont Organ Trio — 21st Amendment</title>
+<link>https://www.wwoz.org/events/1417991</link>
+<guid isPermaLink="false">40b5647a9c9431fbb422b8bc381dd44867aff5cd</guid>
+<description>Venue: 21st Amendment | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Blake Amos — Audubon Clubhouse by Dickie Brennan</title>
-<link>https://www.wwoz.org/events/1389791</link>
-<guid isPermaLink="false">6b28bf4f58afe41ffb26abb4675361a396fea54c</guid>
-<description>Venue: Audubon Clubhouse by Dickie Brennan | Date: Tuesday, December 1 | Time: 4:30pm</description>
-<pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+<title>Firm Roots ft. Peter Harris,The Groovemaster, Derek Douget, and Dwight Fitch Jr. — Bayou Bar at the Pontchartrain</title>
+<link>https://www.wwoz.org/events/1418026</link>
+<guid isPermaLink="false">5ca000fbd123d80524da9fbb60117d29f1fe20f6</guid>
+<description>Venue: Bayou Bar at the Pontchartrain | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Caitie B. &amp; The Hand Me Downs — Bamboula's</title>
-<link>https://www.wwoz.org/events/1415116</link>
-<guid isPermaLink="false">c0c291e1ee37de9762772e0f50c74265a52bfc82</guid>
-<description>Venue: Bamboula's | Date: Tuesday, December 1 | Time: 9:00pm</description>
-<pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+<title>Firm Roots ft. Peter Harris,The Groovemaster, Derek Douget, and Dwight Fitch Jr. — Bayou Bar at the Pontchartrain</title>
+<link>https://www.wwoz.org/events/1418021</link>
+<guid isPermaLink="false">0b82dc43a7be9e3f4dd10174aa6fceebea6c1ab5</guid>
+<description>Venue: Bayou Bar at the Pontchartrain | Date: Wednesday, December 2 | Time: 10:00pm</description>
+<pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Double Bird ft. Peter Harris, Ashlin Parker, Seth Finch, and Adonis Rose — Bayou Bar at the Pontchartrain</title>
-<link>https://www.wwoz.org/events/1418016</link>
-<guid isPermaLink="false">838624ea7a8cc456dfe34ea7dae556e5e0b5bf2a</guid>
-<description>Venue: Bayou Bar at the Pontchartrain | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>Soft Opening ft. Christin Bradford &amp; Anna Laura Quinn — BJ's Lounge</title>
+<link>https://www.wwoz.org/events/1408346</link>
+<guid isPermaLink="false">06ad18516e5fdacda553fdb542f5ef00f1961bef</guid>
+<description>Venue: BJ's Lounge | Date: Wednesday, December 2 | Time: 9:00pm</description>
+<pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Double Bird ft. Peter Harris, Ashlin Parker, Seth Finch, and Adonis Rose — Bayou Bar at the Pontchartrain</title>
-<link>https://www.wwoz.org/events/1418011</link>
-<guid isPermaLink="false">f90d29b2b66b7512228f43d8894d479c1f085887</guid>
-<description>Venue: Bayou Bar at the Pontchartrain | Date: Tuesday, December 1 | Time: 10:00pm</description>
-<pubDate>Tue, 01 Dec 2026 22:00:00 +0000</pubDate>
+<title>Kota Dosa — Blue Nile</title>
+<link>https://www.wwoz.org/events/1408046</link>
+<guid isPermaLink="false">5a05ad1c191090ab53417f82290224c0d5c07a28</guid>
+<description>Venue: Blue Nile | Date: Wednesday, December 2 | Time: 9:00pm</description>
+<pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>AL &amp; Dog + Boys Don't Fight &amp; More! — BJ's Lounge</title>
-<link>https://www.wwoz.org/events/1408266</link>
-<guid isPermaLink="false">4f2e36af9ef6df8d4b6efc1552bde57b9130aae2</guid>
-<description>Venue: BJ's Lounge | Date: Tuesday, December 1 | Time: 9:00pm</description>
-<pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+<title>Marigny Hemenway — Bourbon O Bar at The Bourbon Orleans Hotel</title>
+<link>https://www.wwoz.org/events/1421531</link>
+<guid isPermaLink="false">422f335eb4e9fcbea5290e358a7c68c73c1b906a</guid>
+<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Wednesday, December 2 | Time: 4:00pm</description>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The-Super-Most-Fantastic-Blues-N-Such-Jam — Café Negril</title>
-<link>https://www.wwoz.org/events/1419801</link>
-<guid isPermaLink="false">ce165ba987d7ab17363890033266e652ebede332</guid>
-<description>Venue: Café Negril | Date: Tuesday, December 1 | Time: 7:00pm</description>
-<pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
+<title>Nina Hungerland — Bourbon O Bar at The Bourbon Orleans Hotel</title>
+<link>https://www.wwoz.org/events/1421526</link>
+<guid isPermaLink="false">1063fdf8ef5b789f448937538c7781a708120c77</guid>
+<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Dylan James — Buffa's</title>
+<link>https://www.wwoz.org/events/1419896</link>
+<guid isPermaLink="false">c79abbadc42353714e3ecd133f42aad0494fb842</guid>
+<description>Venue: Buffa's | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Gizinti Trio — Café Degas</title>
+<link>https://www.wwoz.org/events/1391531</link>
+<guid isPermaLink="false">b64d74dcb302185e505ed7e1b5c32073ef1bc939</guid>
+<description>Venue: Café Degas | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Songs For The People with Hannah Kreiger-Benson, Joshua The Bock, Sariyah Idan &amp; Isaac B Netters — Café Istanbul</title>
+<link>https://www.wwoz.org/events/1421101</link>
+<guid isPermaLink="false">66f21fcb40e051ed59b4ad2dec39d3334632f9fe</guid>
+<description>Venue: Café Istanbul | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Dolce Ritmo Band — Café Negril</title>
+<link>https://www.wwoz.org/events/1419826</link>
+<guid isPermaLink="false">523bc39ae978a7ddb578b2c33fe65e44710e5d21</guid>
+<description>Venue: Café Negril | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Jam-ilton — Café Negril</title>
+<link>https://www.wwoz.org/events/1419831</link>
+<guid isPermaLink="false">39c2fc9392d5ef2c29c929e8993dad2af385ad6d</guid>
+<description>Venue: Café Negril | Date: Wednesday, December 2 | Time: 9:30pm</description>
+<pubDate>Wed, 02 Dec 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Les Getrex — Cajun Boil House</title>
-<link>https://www.wwoz.org/events/1414591</link>
-<guid isPermaLink="false">c35b690162e228d4574564e703e58be3ef8b89d2</guid>
-<description>Venue: Cajun Boil House | Date: Tuesday, December 1 | Time: 4:00pm</description>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1414596</link>
+<guid isPermaLink="false">2ba70cb520f43dea7333c4e7195f3483ccb64cd7</guid>
+<description>Venue: Cajun Boil House | Date: Wednesday, December 2 | Time: 4:00pm</description>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Naomie April — Carousel Bar &amp; Lounge at Hotel Monteleone</title>
-<link>https://www.wwoz.org/events/1413151</link>
-<guid isPermaLink="false">61354b68a7069a34d8a89a53e8add5caba91bf12</guid>
-<description>Venue: Carousel Bar &amp; Lounge at Hotel Monteleone | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>American Aquarium + David Wimbish &amp; The Collection — Chickie Wah Wah</title>
+<link>https://www.wwoz.org/events/1361686</link>
+<guid isPermaLink="false">32d1927282647da4f8dfb72ff8fa3452bf65c962</guid>
+<description>Venue: Chickie Wah Wah | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>John R. Miller + Lou Hazel — Chickie Wah Wah</title>
-<link>https://www.wwoz.org/events/1388771</link>
-<guid isPermaLink="false">72ad10731db234a545d5d258558b741753c7d49c</guid>
-<description>Venue: Chickie Wah Wah | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>Piano on a Truck ft. André Bohren — Coliseum Square Park (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1417411</link>
+<guid isPermaLink="false">47946b1746f12518c11f34e0870de997afeabbaf</guid>
+<description>Venue: Coliseum Square Park (OUTDOORS) | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Ricky Knight Jazz Trio — Crescent City Brewhouse</title>
-<link>https://www.wwoz.org/events/1416741</link>
-<guid isPermaLink="false">6812ff633de22b0f5bdc759507440f46c56c456d</guid>
-<description>Venue: Crescent City Brewhouse | Date: Tuesday, December 1 | Time: 6:00pm</description>
-<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<title>The Thomas Dunford Jazz Trio — Crescent City Brewhouse</title>
+<link>https://www.wwoz.org/events/1416791</link>
+<guid isPermaLink="false">d68a6829c7b76669ce3d3f63cd8b6ab84d3ad081</guid>
+<description>Venue: Crescent City Brewhouse | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Gal Holiday &amp; The Honky Tonk Revue — d.b.a.</title>
-<link>https://www.wwoz.org/events/1417181</link>
-<guid isPermaLink="false">b596d1c10573cc37969aeda6f687660e6a6f26a5</guid>
-<description>Venue: d.b.a. | Date: Tuesday, December 1 | Time: 6:00pm</description>
-<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<title>Jenavieve &amp; The Winding Boys — d.b.a.</title>
+<link>https://www.wwoz.org/events/1419631</link>
+<guid isPermaLink="false">20b8acdcce2f0aec1e4742ef97d56710c10d06b8</guid>
+<description>Venue: d.b.a. | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Tom Hook — Dos Jefes</title>
-<link>https://www.wwoz.org/events/1416996</link>
-<guid isPermaLink="false">bc2af04dc9645f0df566e6f9b3412c39133b543c</guid>
-<description>Venue: Dos Jefes | Date: Tuesday, December 1 | Time: 8:30pm</description>
-<pubDate>Tue, 01 Dec 2026 20:30:00 +0000</pubDate>
+<title>The Next Level Band — d.b.a.</title>
+<link>https://www.wwoz.org/events/1419636</link>
+<guid isPermaLink="false">2754e1667faf7c3dbd63e95ab312e966f7fefa67</guid>
+<description>Venue: d.b.a. | Date: Wednesday, December 2 | Time: 9:00pm</description>
+<pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Solid Harmony — Ellis Marsalis Center for Music</title>
-<link>https://www.wwoz.org/events/1379576</link>
-<guid isPermaLink="false">7027bed55c100e01be239314cac46b54610b1d32</guid>
-<description>Venue: Ellis Marsalis Center for Music | Date: Tuesday, December 1 | Time: 6:30pm</description>
-<pubDate>Tue, 01 Dec 2026 18:30:00 +0000</pubDate>
+<title>Jeremy Davenport — Davenport Lounge at The Ritz-Carlton</title>
+<link>https://www.wwoz.org/events/1410221</link>
+<guid isPermaLink="false">844d66825483a05609a34ab448069537e2d734ad</guid>
+<description>Venue: Davenport Lounge at The Ritz-Carlton | Date: Wednesday, December 2 | Time: 5:30pm</description>
+<pubDate>Wed, 02 Dec 2026 17:30:00 +0000</pubDate>
 </item>
 <item>
-<title>The "Randy" WhatSons — Favela Chic</title>
-<link>https://www.wwoz.org/events/1414701</link>
-<guid isPermaLink="false">e3e8856564244e542dfa13688597afda0c95a25b</guid>
-<description>Venue: Favela Chic | Date: Tuesday, December 1 | Time: 7:00pm</description>
-<pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
+<title>The Drop Inn Jam Session ft. Jerrica Ricard — Dew Drop Inn Hotel &amp; Lounge</title>
+<link>https://www.wwoz.org/events/1419786</link>
+<guid isPermaLink="false">366765466a9ea0380ba6cf6d66ed1098e9b50bee</guid>
+<description>Venue: Dew Drop Inn Hotel &amp; Lounge | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Kris Tokarski — Dos Jefes</title>
+<link>https://www.wwoz.org/events/1417136</link>
+<guid isPermaLink="false">8742642ee9614ad613247891c9f816393633a6f1</guid>
+<description>Venue: Dos Jefes | Date: Wednesday, December 2 | Time: 8:30pm</description>
+<pubDate>Wed, 02 Dec 2026 20:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Sean Riley — Double Dealer at the Orpheum Theater</title>
+<link>https://www.wwoz.org/events/1417196</link>
+<guid isPermaLink="false">e8d0b219adf9bec77bc7755852e39b1a97d84e39</guid>
+<description>Venue: Double Dealer at the Orpheum Theater | Date: Wednesday, December 2 | Time: 9:30pm</description>
+<pubDate>Wed, 02 Dec 2026 21:30:00 +0000</pubDate>
+</item>
+<item>
+<title>St Anthony ft. The Stitch — Favela Chic</title>
+<link>https://www.wwoz.org/events/1418201</link>
+<guid isPermaLink="false">15727655ea92dbd97159f882e870d6d006f6011c</guid>
+<description>Venue: Favela Chic | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Richard "Piano" Scott — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1418266</link>
-<guid isPermaLink="false">0179869c7b175ec4bf7c0adb550a3b2e9bec88e7</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Tuesday, December 1 | Time: 1:00pm</description>
-<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1418391</link>
+<guid isPermaLink="false">8d31eef14c7754084691d10ff77189d5e0b7d138</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Wednesday, December 2 | Time: 1:00pm</description>
+<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Colin Myers Orchestra — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1418301</link>
-<guid isPermaLink="false">d4a8a1b232808363d6d0c487600b3dc1562cc32f</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Tuesday, December 1 | Time: 5:00pm</description>
-<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<title>Bourbon Street Stars — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1418386</link>
+<guid isPermaLink="false">b5eb18c87ff57e561f0deed9c2b135a8aabb0480</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Wednesday, December 2 | Time: 5:00pm</description>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Fritzel's All Star Band with Jeff Kreis — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1418336</link>
-<guid isPermaLink="false">3d3c6776334259a28c6822292c9c3788e0d35557</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>Fritzel's All Star Band with Kevin Ray Clark — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1418341</link>
+<guid isPermaLink="false">d0b718b1644b7aad3e12e6b3365b1c950cfa27a7</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Sam Lobley Trio — Jazz Playhouse</title>
-<link>https://www.wwoz.org/events/1413506</link>
-<guid isPermaLink="false">968c54740c5df19f28750312d4870e27e0d2096c</guid>
-<description>Venue: Jazz Playhouse | Date: Tuesday, December 1 | Time: 7:30pm</description>
-<pubDate>Tue, 01 Dec 2026 19:30:00 +0000</pubDate>
+<title>The Dewdrops + Nikaness + Penelope Shriver — Gasa Gasa</title>
+<link>https://www.wwoz.org/events/1414736</link>
+<guid isPermaLink="false">30ac37eeb85c4e68cca1ac7400a680d4890ea243</guid>
+<description>Venue: Gasa Gasa | Date: Wednesday, December 2 | Time: 9:00pm</description>
+<pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Solo Piano Barbecue Party with Mike Jones — Kermit's Tremé Mother-in-Law Lounge</title>
-<link>https://www.wwoz.org/events/1410531</link>
-<guid isPermaLink="false">e6e504006b5961f5f12b01e556194bdd578f8907</guid>
-<description>Venue: Kermit's Tremé Mother-in-Law Lounge | Date: Tuesday, December 1 | Time: 3:00pm</description>
-<pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+<title>The Amazing Henrietta — Holy Diver</title>
+<link>https://www.wwoz.org/events/1419401</link>
+<guid isPermaLink="false">18c51eebb17ae079287f72741d32695602ce3501</guid>
+<description>Venue: Holy Diver | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Big Joe Kennedy — Mahogany Jazz Hall</title>
-<link>https://www.wwoz.org/events/1417621</link>
-<guid isPermaLink="false">e93c6d46be5983cba3ffe5e77aa942635b080561</guid>
-<description>Venue: Mahogany Jazz Hall | Date: Tuesday, December 1 | Time: 6:00pm</description>
-<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<title>BEWLES + Natasha Sanchez — Howlin' Wolf - The Den</title>
+<link>https://www.wwoz.org/events/1418521</link>
+<guid isPermaLink="false">08137b539a5678d60c4479e4457c746824d0a338</guid>
+<description>Venue: Howlin' Wolf - The Den | Date: Wednesday, December 2 | Time: 7:30pm</description>
+<pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Joe Lastie's New Orleans Sound ft. Gregg Stafford — Mahogany Jazz Hall</title>
-<link>https://www.wwoz.org/events/1417661</link>
-<guid isPermaLink="false">e488443e518b7e7c4a7bbfad2df5e139e182701a</guid>
-<description>Venue: Mahogany Jazz Hall | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>Funkin’ it up with Big Sam — Jazz Playhouse</title>
+<link>https://www.wwoz.org/events/1413421</link>
+<guid isPermaLink="false">aad04525e9feb948cd5680a4c9a6eff5a14f340c</guid>
+<description>Venue: Jazz Playhouse | Date: Wednesday, December 2 | Time: 7:30pm</description>
+<pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Danny Rubio &amp; the Catahoula Music Company — Maison Bourbon Jazz Club</title>
-<link>https://www.wwoz.org/events/1404556</link>
-<guid isPermaLink="false">a9ea3c1948c05f9bac8a03d045ea4be7bfbcbb62</guid>
-<description>Venue: Maison Bourbon Jazz Club | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>Solo Piano Barbecue Party with D.R. — Kermit's Tremé Mother-in-Law Lounge</title>
+<link>https://www.wwoz.org/events/1410436</link>
+<guid isPermaLink="false">8cf42b3cf9e243e26e9275329eb5d7094c99e70d</guid>
+<description>Venue: Kermit's Tremé Mother-in-Law Lounge | Date: Wednesday, December 2 | Time: 3:00pm</description>
+<pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Very Good Tuesday ft. Rob Kellner, Terence Higgins, Ari Teitel &amp; More! — Maple Leaf</title>
-<link>https://www.wwoz.org/events/1418546</link>
-<guid isPermaLink="false">57e61be5f4afb6faa539483e0dd957534759dc23</guid>
-<description>Venue: Maple Leaf | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>Raphael Bas — Lobby Lounge at JW Marriott</title>
+<link>https://www.wwoz.org/events/1361901</link>
+<guid isPermaLink="false">fbfe46c0d8e6b7fe5e5f22b454bcb5cd19d1bc6f</guid>
+<description>Venue: Lobby Lounge at JW Marriott | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Arrowhead Jazz Band with Haruka Kikuchi &amp; Herman LeBeaux — New Orleans Jazz National Historical Park</title>
-<link>https://www.wwoz.org/events/1418106</link>
-<guid isPermaLink="false">19ffff2ae5a553f787ac0cee9d04bf8cde9e3052</guid>
-<description>Venue: New Orleans Jazz National Historical Park | Date: Tuesday, December 1 | Time: 3:00pm</description>
-<pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+<title>Outlander Live in Concert — Mahalia Jackson Theater for the Performing Arts</title>
+<link>https://www.wwoz.org/events/1414941</link>
+<guid isPermaLink="false">0f5b2672d483c0c4340352ec6e5fac71c8c112ee</guid>
+<description>Venue: Mahalia Jackson Theater for the Performing Arts | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>NOLA Dukes Showcase — NOLA Brewing</title>
-<link>https://www.wwoz.org/events/1416651</link>
-<guid isPermaLink="false">96fa137e5decbe8a4f18a2783b9cd84228a772b6</guid>
-<description>Venue: NOLA Brewing | Date: Tuesday, December 1 | Time: 7:00pm</description>
-<pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
+<title>Paul Longstreth — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1417676</link>
+<guid isPermaLink="false">e0bb10cb56b31023a6bc4b89b41c776de4f3c7e1</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Big Easy Stompers Line Dancing &amp; Lessons — Okay Bar</title>
-<link>https://www.wwoz.org/events/1404901</link>
-<guid isPermaLink="false">4dbfefd4b08d774258b23c2a8d49828dce09b4bc</guid>
-<description>Venue: Okay Bar | Date: Tuesday, December 1 | Time: 8:00pm</description>
-<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<title>The Mahogany Hall All Stars ft. Tom Fischer — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1417696</link>
+<guid isPermaLink="false">08ead74c9d6549b24ee2bb305b73126750444d40</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Aurélien Barnes — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416021</link>
-<guid isPermaLink="false">6a4bbc8048b15764d929aff595b98ecbecfcef01</guid>
-<description>Venue: Preservation Hall | Date: Tuesday, December 1 | Time: 5:00pm</description>
-<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<title>Ashlar Organ Time — Maple Leaf</title>
+<link>https://www.wwoz.org/events/1418551</link>
+<guid isPermaLink="false">6cd5a98e412c7971699024816ae83dee32557725</guid>
+<description>Venue: Maple Leaf | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Aurélien Barnes — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416026</link>
-<guid isPermaLink="false">cafc0d0d20bb19f23f763b419d9cb9e6965e7542</guid>
-<description>Venue: Preservation Hall | Date: Tuesday, December 1 | Time: 6:15pm</description>
-<pubDate>Tue, 01 Dec 2026 18:15:00 +0000</pubDate>
+<title>Lynn Drury Original Music Only — MRB</title>
+<link>https://www.wwoz.org/events/1415801</link>
+<guid isPermaLink="false">eef24446352a0d489b33f8bb097c9fbfe878fb15</guid>
+<description>Venue: MRB | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Aurélien Barnes — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416031</link>
-<guid isPermaLink="false">24ba1611511eb4dd3db7d3191b0daf7b6fba9684</guid>
-<description>Venue: Preservation Hall | Date: Tuesday, December 1 | Time: 7:30pm</description>
-<pubDate>Tue, 01 Dec 2026 19:30:00 +0000</pubDate>
+<title>Davis Rogan — New Orleans Jazz National Historical Park</title>
+<link>https://www.wwoz.org/events/1418131</link>
+<guid isPermaLink="false">14d906398f53e22fcbb6f5ed79b99a6fc684dad4</guid>
+<description>Venue: New Orleans Jazz National Historical Park | Date: Wednesday, December 2 | Time: 3:00pm</description>
+<pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Aurélien Barnes — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416036</link>
-<guid isPermaLink="false">5a155e6dba4729239997a2810ece8278e94c2891</guid>
-<description>Venue: Preservation Hall | Date: Tuesday, December 1 | Time: 8:45pm</description>
-<pubDate>Tue, 01 Dec 2026 20:45:00 +0000</pubDate>
+<title>French Market District’s Annual Holiday Tree Lighting ft. Performances by Robin Barnes, The Victory Belles &amp; More! — Oscar Dunn Park (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1416981</link>
+<guid isPermaLink="false">caca97534ad557654954df7bbc199666b9497b52</guid>
+<description>Venue: Oscar Dunn Park (OUTDOORS) | Date: Wednesday, December 2 | Time: 3:00pm</description>
+<pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Rebirth Brass Band — Rabbit Hole, The</title>
-<link>https://www.wwoz.org/events/1389456</link>
-<guid isPermaLink="false">13a046018b50abc1bc7b2106505c13ac52cebdbd</guid>
-<description>Venue: Rabbit Hole, The | Date: Tuesday, December 1 | Time: 10:00pm</description>
-<pubDate>Tue, 01 Dec 2026 22:00:00 +0000</pubDate>
+<title>Victoria Amato &amp; Natalie Mae + Jim Lockwood &amp; Lisa Bittick-Lowe — Pat O'Brien's</title>
+<link>https://www.wwoz.org/events/1421281</link>
+<guid isPermaLink="false">b1507f2f6524d43ed3f2f1da82c2ddfb3c58c4a9</guid>
+<description>Venue: Pat O'Brien's | Date: Wednesday, December 2 | Time: 4:00pm</description>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Nat &amp; Kat Cajun String Band — Salon Salon</title>
-<link>https://www.wwoz.org/events/1406146</link>
-<guid isPermaLink="false">51e946cfb38120924e7c17da65a5984bc8680cfa</guid>
-<description>Venue: Salon Salon | Date: Tuesday, December 1 | Time: 7:00pm</description>
-<pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
+<title>The Scratch Brothers — Paulie's</title>
+<link>https://www.wwoz.org/events/1414476</link>
+<guid isPermaLink="false">0bf07c6b0d8f84036c7d9da816edc0f8aaf2fc44</guid>
+<description>Venue: Paulie's | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Taylor Mroski + Izzy Chase + Autumn Dominguez — Siberia</title>
-<link>https://www.wwoz.org/events/1412346</link>
-<guid isPermaLink="false">3211ccf526b77c5c6ecb13029849bece035afa41</guid>
-<description>Venue: Siberia | Date: Tuesday, December 1 | Time: 9:00pm</description>
-<pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+<title>Mikayla Braun — Picnic Provisions &amp; Whiskey (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1382201</link>
+<guid isPermaLink="false">64f830ac29010039567869712e4dd893f91688e5</guid>
+<description>Venue: Picnic Provisions &amp; Whiskey (OUTDOORS) | Date: Wednesday, December 2 | Time: 5:00pm</description>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Pat Casey's Tribute to Jaco Pastorius with Ricky Sebastian — Snug Harbor</title>
-<link>https://www.wwoz.org/events/1419696</link>
-<guid isPermaLink="false">23ba1096500d59937b58f0dbd7c754cad59ba68f</guid>
-<description>Venue: Snug Harbor | Date: Tuesday, December 1 | Time: 7:00pm</description>
-<pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416081</link>
+<guid isPermaLink="false">c611b5087510895f8bf0e6f8a332cc296a0514b6</guid>
+<description>Venue: Preservation Hall | Date: Wednesday, December 2 | Time: 5:00pm</description>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Pat Casey's Tribute to Jaco Pastorius with Ricky Sebastian — Snug Harbor</title>
-<link>https://www.wwoz.org/events/1419701</link>
-<guid isPermaLink="false">32511c3e834502bdcabc6042e6015c57e50606d8</guid>
-<description>Venue: Snug Harbor | Date: Tuesday, December 1 | Time: 9:00pm</description>
-<pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416086</link>
+<guid isPermaLink="false">b66dee8703da690e3c55ae6d6ef53fb27b7cc961</guid>
+<description>Venue: Preservation Hall | Date: Wednesday, December 2 | Time: 6:15pm</description>
+<pubDate>Wed, 02 Dec 2026 18:15:00 +0000</pubDate>
+</item>
+<item>
+<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416091</link>
+<guid isPermaLink="false">3d1f47d34e7cc97c3eb887563a62757a5bc0b900</guid>
+<description>Venue: Preservation Hall | Date: Wednesday, December 2 | Time: 7:30pm</description>
+<pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416096</link>
+<guid isPermaLink="false">568f755ac6c3beab96cb4249d8c1136fc3c41430</guid>
+<description>Venue: Preservation Hall | Date: Wednesday, December 2 | Time: 8:45pm</description>
+<pubDate>Wed, 02 Dec 2026 20:45:00 +0000</pubDate>
+</item>
+<item>
+<title>Jodeci — Saenger Theatre</title>
+<link>https://www.wwoz.org/events/1414916</link>
+<guid isPermaLink="false">5fb477e7e3982bf9990af1c580137b3653550780</guid>
+<description>Venue: Saenger Theatre | Date: Wednesday, December 2 | Time: 7:30pm</description>
+<pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Charlie Halloran &amp; the Tropicales : Holidays New Orleans Style — Saint Louis Cathedral</title>
+<link>https://www.wwoz.org/events/1414081</link>
+<guid isPermaLink="false">3a1fcfe6d86dc299e6e7f49d150254476f78841c</guid>
+<description>Venue: Saint Louis Cathedral | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Chambre Noir with PACO — Santos Bar</title>
+<link>https://www.wwoz.org/events/1419506</link>
+<guid isPermaLink="false">0b6544eb1670ce83ef840f9d0a3d1c4687fe3e09</guid>
+<description>Venue: Santos Bar | Date: Wednesday, December 2 | Time: 10:00pm</description>
+<pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Mitch Woods CD Release — Snug Harbor</title>
+<link>https://www.wwoz.org/events/1413766</link>
+<guid isPermaLink="false">cd93788be229449f83a278bc74b2bdecbde01f0d</guid>
+<description>Venue: Snug Harbor | Date: Wednesday, December 2 | Time: 4:30pm</description>
+<pubDate>Wed, 02 Dec 2026 16:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Delfeayo Marsalis &amp; The Uptown Jazz Orchestra — Snug Harbor</title>
+<link>https://www.wwoz.org/events/1419711</link>
+<guid isPermaLink="false">b67ebd7d64bdca1553c483c8bd1138b3f374484e</guid>
+<description>Venue: Snug Harbor | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Delfeayo Marsalis &amp; The Uptown Jazz Orchestra — Snug Harbor</title>
+<link>https://www.wwoz.org/events/1419706</link>
+<guid isPermaLink="false">6cf3c58d618e454976822055016ed8c5501da6bd</guid>
+<description>Venue: Snug Harbor | Date: Wednesday, December 2 | Time: 9:00pm</description>
+<pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
 <title>The Chris Christy Band — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1419661</link>
-<guid isPermaLink="false">a4eac6b2231a700cb7cd10e73eedcea880cade25</guid>
-<description>Venue: Spotted Cat | Date: Tuesday, December 1 | Time: 2:00pm</description>
-<pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1419676</link>
+<guid isPermaLink="false">f0202678e175a4d96881b363b0339a9b11e8b5b9</guid>
+<description>Venue: Spotted Cat | Date: Wednesday, December 2 | Time: 2:00pm</description>
+<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Sweetie Pies of New Orleans — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1419656</link>
-<guid isPermaLink="false">90f3430a8730703d639faa3e256819a4b2e585de</guid>
-<description>Venue: Spotted Cat | Date: Tuesday, December 1 | Time: 6:00pm</description>
-<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<title>Shotgun Jazz Band — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1419671</link>
+<guid isPermaLink="false">45cad539ef6abdb1b19cb8f7829ad7a390820e5c</guid>
+<description>Venue: Spotted Cat | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Smoking Time Jazz Club — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1419651</link>
-<guid isPermaLink="false">4c285e41403e0a27d8dacadc7563ccda004132f4</guid>
-<description>Venue: Spotted Cat | Date: Tuesday, December 1 | Time: 9:30pm</description>
-<pubDate>Tue, 01 Dec 2026 21:30:00 +0000</pubDate>
-</item>
-<item>
-<title>Steamboat Stompers — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1415466</link>
-<guid isPermaLink="false">ee71092d1493b3c42687a1ce09165782e357076d</guid>
-<description>Venue: Steamboat Natchez | Date: Tuesday, December 1 | Time: 11:00am</description>
-<pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+<title>Marty Peters &amp; The Party Meters — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1419666</link>
+<guid isPermaLink="false">04e83314e0eaa4c66b541c4e567e90e6f7a2d10c</guid>
+<description>Venue: Spotted Cat | Date: Wednesday, December 2 | Time: 9:30pm</description>
+<pubDate>Wed, 02 Dec 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Steamboat Stompers — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1415681</link>
-<guid isPermaLink="false">e6c9b4ad69d69c4b641195f69425b4dbdb13a1cd</guid>
-<description>Venue: Steamboat Natchez | Date: Tuesday, December 1 | Time: 2:00pm</description>
-<pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1415531</link>
+<guid isPermaLink="false">e290fb929287ce103e52b71b7d35bd2a28205280</guid>
+<description>Venue: Steamboat Natchez | Date: Wednesday, December 2 | Time: 11:00am</description>
+<pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Steamboat Stompers — Steamboat Natchez</title>
+<link>https://www.wwoz.org/events/1415676</link>
+<guid isPermaLink="false">5b1b9ce9bc175ed2ac5fe766a19cfad882d1c298</guid>
+<description>Venue: Steamboat Natchez | Date: Wednesday, December 2 | Time: 2:00pm</description>
+<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Dukes of Dixieland — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1415316</link>
-<guid isPermaLink="false">aeee8da0f6a2a08836427e33ab7ec729b7670e3f</guid>
-<description>Venue: Steamboat Natchez | Date: Tuesday, December 1 | Time: 6:00pm</description>
-<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1415331</link>
+<guid isPermaLink="false">366ac7cda08b9abb2ec6dcc810bb96f5818340ff</guid>
+<description>Venue: Steamboat Natchez | Date: Wednesday, December 2 | Time: 6:00pm</description>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Shakey Graves + Jobi Riccio — Tipitina's</title>
+<link>https://www.wwoz.org/events/1349951</link>
+<guid isPermaLink="false">c9f182e7700fbed4d1dbf324ee4fc3ada4d9ca60</guid>
+<description>Venue: Tipitina's | Date: Wednesday, December 2 | Time: 8:00pm</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Kid Merv — Tipsy Trumpet</title>
+<link>https://www.wwoz.org/events/1419361</link>
+<guid isPermaLink="false">6d8a1f006100eada5eed172d86e8ba6e6e26adc5</guid>
+<description>Venue: Tipsy Trumpet | Date: Wednesday, December 2 | Time: 12:00pm</description>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Dave Ferrato — Tropical Isle Bourbon</title>
+<link>https://www.wwoz.org/events/1421161</link>
+<guid isPermaLink="false">20ae5671f1b30caab9a82a54b244406d1b05544d</guid>
+<description>Venue: Tropical Isle Bourbon | Date: Wednesday, December 2 | Time: 7:00pm</description>
+<pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Ugly Rumors — True South</title>
+<link>https://www.wwoz.org/events/1401581</link>
+<guid isPermaLink="false">ca653d768d6c81b9d8054760dcb37fbd19916a61</guid>
+<description>Venue: True South | Date: Wednesday, December 2 | Time: 7:30pm</description>
+<pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Italian Night with Rapuzzi’s Glo Worm Trio — Vaughan's Lounge</title>
+<link>https://www.wwoz.org/events/1414821</link>
+<guid isPermaLink="false">f0078014ad6a7890918ac51597bab32e2c4fbc2a</guid>
+<description>Venue: Vaughan's Lounge | Date: Wednesday, December 2 | Time: 5:00pm</description>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
