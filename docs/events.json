@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-04T09:39:49.315770+00:00",
-  "count": 89,
+  "generated_at": "2026-12-04T20:49:04.283264+00:00",
+  "count": 90,
   "events": [
     {
       "id": "10f4b0c0d626dfd9d7dc285f35faed8d1f8328fa",
@@ -235,7 +235,7 @@
     {
       "id": "f42cbb080c4643d2e4ce685f8c4528cc7b16e30a",
       "source": "wwoz",
-      "title": "Jazz to Table ft. Gloworm Trio",
+      "title": "Jazz to Table ft. Robin Rapuzzi's Glo Worm Trio",
       "venue": "Brutto Americano",
       "venue_url": "https://www.wwoz.org/organizations/brutto-americano",
       "event_url": "https://www.wwoz.org/events/1412831",
@@ -399,6 +399,18 @@
       "time_text": "4:00pm",
       "start": "2026-12-04T16:00:00+00:00",
       "description": "Venue: Favela Chic | Date: Friday, December 4 | Time: 4:00pm"
+    },
+    {
+      "id": "22d9a9ba5b8ec7c7fd0a38fb88d03d29b5f248ab",
+      "source": "wwoz",
+      "title": "J.A.M. Brass Band",
+      "venue": "Favela Chic",
+      "venue_url": "https://www.wwoz.org/organizations/favela-chic",
+      "event_url": "https://www.wwoz.org/events/1422061",
+      "date_text": "Friday, December 4",
+      "time_text": "7:00pm",
+      "start": "2026-12-04T19:00:00+00:00",
+      "description": "Venue: Favela Chic | Date: Friday, December 4 | Time: 7:00pm"
     },
     {
       "id": "0ff7ff0cf9c9905c89ff80ea89dabb566484781a",

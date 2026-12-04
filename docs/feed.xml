@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 09:39:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 20:49:04 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>John Lisi &amp; Delta Funk — 21st Amendment</title>
@@ -141,7 +141,7 @@
 <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Jazz to Table ft. Gloworm Trio — Brutto Americano</title>
+<title>Jazz to Table ft. Robin Rapuzzi's Glo Worm Trio — Brutto Americano</title>
 <link>https://www.wwoz.org/events/1412831</link>
 <guid isPermaLink="false">f42cbb080c4643d2e4ce685f8c4528cc7b16e30a</guid>
 <description>Venue: Brutto Americano | Date: Friday, December 4 | Time: 7:00pm</description>
@@ -237,6 +237,13 @@
 <guid isPermaLink="false">7cb503b818d1da1a2f478e37809615e9c16830bc</guid>
 <description>Venue: Favela Chic | Date: Friday, December 4 | Time: 4:00pm</description>
 <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>J.A.M. Brass Band — Favela Chic</title>
+<link>https://www.wwoz.org/events/1422061</link>
+<guid isPermaLink="false">22d9a9ba5b8ec7c7fd0a38fb88d03d29b5f248ab</guid>
+<description>Venue: Favela Chic | Date: Friday, December 4 | Time: 7:00pm</description>
+<pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Bayou Kaiju — Fred Hampton Free Store</title>
