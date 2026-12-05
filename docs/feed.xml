@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 20:49:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 02:54:00 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>John Lisi &amp; Delta Funk — 21st Amendment</title>
@@ -545,6 +545,13 @@
 <guid isPermaLink="false">18696b801f146f4f2155c40eabf0a1650c63b292</guid>
 <description>Venue: Saturn Bar | Date: Friday, December 4 | Time: 10:00pm</description>
 <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>The Silver Lining Serenaders — Seawitch Restaurant &amp; Oyster Bar (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1422231</link>
+<guid isPermaLink="false">597dfb18b8e86441f6152d7fda69a30b71c98ab6</guid>
+<description>Venue: Seawitch Restaurant &amp; Oyster Bar (OUTDOORS) | Date: Friday, December 4 | Time: 5:00pm</description>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Boyfriend (Night 1) — Siberia</title>
