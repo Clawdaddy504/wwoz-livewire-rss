@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-07T13:21:44.961880+00:00",
-  "count": 49,
+  "generated_at": "2026-12-08T04:21:39.109355+00:00",
+  "count": 51,
   "events": [
     {
       "id": "6706ad14ee68e9b897de46286aa9f0ad98133054",
@@ -41,9 +41,21 @@
       "description": "Venue: Bamboula's | Date: Monday, December 7 | Time: 12:00pm"
     },
     {
+      "id": "474490238927c83ef4d81006ac754a134ce7849a",
+      "source": "wwoz",
+      "title": "The New Orleans Rug Cutters",
+      "venue": "Bamboula's",
+      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
+      "event_url": "https://www.wwoz.org/events/1422436",
+      "date_text": "Monday, December 7",
+      "time_text": "12:00pm",
+      "start": "2026-12-07T12:00:00+00:00",
+      "description": "Venue: Bamboula's | Date: Monday, December 7 | Time: 12:00pm"
+    },
+    {
       "id": "c8d6a3caa361c0419a8769d4edc466dee952b3ed",
       "source": "wwoz",
-      "title": "Jon Roniger Band",
+      "title": "Jon Roniger & The Good for Nothin\u2019 Band",
       "venue": "Bamboula's",
       "venue_url": "https://www.wwoz.org/organizations/bamboulas",
       "event_url": "https://www.wwoz.org/events/1421871",
@@ -531,6 +543,18 @@
       "time_text": "9:30pm",
       "start": "2026-12-07T21:30:00+00:00",
       "description": "Venue: Spotted Cat | Date: Monday, December 7 | Time: 9:30pm"
+    },
+    {
+      "id": "58a655c6bd339e0071c013ff7b6837f629935d0d",
+      "source": "wwoz",
+      "title": "Max Bien Kahn + Rose Vaughn",
+      "venue": "St. Roch Tavern",
+      "venue_url": "https://www.wwoz.org/organizations/st-roch-tavern",
+      "event_url": "https://www.wwoz.org/events/1422326",
+      "date_text": "Monday, December 7",
+      "time_text": "9:00pm",
+      "start": "2026-12-07T21:00:00+00:00",
+      "description": "Venue: St. Roch Tavern | Date: Monday, December 7 | Time: 9:00pm"
     },
     {
       "id": "edb47ef2a65546ffbb02f0d291dae61161dc15cc",

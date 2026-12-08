@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 13:21:44 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:21:39 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>James Beaumont &amp; Coyote Duo — 21st Amendment</title>
@@ -29,7 +29,14 @@
 <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Jon Roniger Band — Bamboula's</title>
+<title>The New Orleans Rug Cutters — Bamboula's</title>
+<link>https://www.wwoz.org/events/1422436</link>
+<guid isPermaLink="false">474490238927c83ef4d81006ac754a134ce7849a</guid>
+<description>Venue: Bamboula's | Date: Monday, December 7 | Time: 12:00pm</description>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Jon Roniger &amp; The Good for Nothin’ Band — Bamboula's</title>
 <link>https://www.wwoz.org/events/1421871</link>
 <guid isPermaLink="false">c8d6a3caa361c0419a8769d4edc466dee952b3ed</guid>
 <description>Venue: Bamboula's | Date: Monday, December 7 | Time: 4:30pm</description>
@@ -314,6 +321,13 @@
 <guid isPermaLink="false">d5856636601bf44b3765e825ce973d6defc433be</guid>
 <description>Venue: Spotted Cat | Date: Monday, December 7 | Time: 9:30pm</description>
 <pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Max Bien Kahn + Rose Vaughn — St. Roch Tavern</title>
+<link>https://www.wwoz.org/events/1422326</link>
+<guid isPermaLink="false">58a655c6bd339e0071c013ff7b6837f629935d0d</guid>
+<description>Venue: St. Roch Tavern | Date: Monday, December 7 | Time: 9:00pm</description>
+<pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Steamboat Stompers — Steamboat Natchez</title>
