@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 09:34:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:51:28 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>Big Joe Kennedy — 21st Amendment</title>
@@ -169,6 +169,27 @@
 <pubDate>Thu, 10 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
+<title>The Experience — Café Istanbul</title>
+<link>https://www.wwoz.org/events/1423526</link>
+<guid isPermaLink="false">bc52b04bf3b12763df977a21100ee2128eb17dd5</guid>
+<description>Venue: Café Istanbul | Date: Thursday, December 10 | Time: 8:00pm</description>
+<pubDate>Thu, 10 Dec 2026 20:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Dana Abbott — Café Negril</title>
+<link>https://www.wwoz.org/events/1423546</link>
+<guid isPermaLink="false">0923f1ff553b837819c75316706ceffe8f80896a</guid>
+<description>Venue: Café Negril | Date: Thursday, December 10 | Time: 6:30pm</description>
+<pubDate>Thu, 10 Dec 2026 18:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Sierra Green — Café Negril</title>
+<link>https://www.wwoz.org/events/1423551</link>
+<guid isPermaLink="false">08ad1b6af085197e83590ce583331bae341de8f7</guid>
+<description>Venue: Café Negril | Date: Thursday, December 10 | Time: 10:00pm</description>
+<pubDate>Thu, 10 Dec 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Writer's Round with Joy Clark, Kathryn Rose Wood, Lilli Lewis, &amp; Mikayla Braun — Carrollton Station</title>
 <link>https://www.wwoz.org/events/1414141</link>
 <guid isPermaLink="false">12478d8cc68276639848d0401071fa712d27e8e2</guid>
@@ -258,6 +279,13 @@
 <guid isPermaLink="false">95618254c2902de47c8578253ef0ce86bb203762</guid>
 <description>Venue: Fritzel's Jazz Club | Date: Thursday, December 10 | Time: 8:00pm</description>
 <pubDate>Thu, 10 Dec 2026 20:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Escape-ism + Benni + Banana Creems Sound Machine — Gasa Gasa</title>
+<link>https://www.wwoz.org/events/1423516</link>
+<guid isPermaLink="false">2e18421420a105e8b000786526f7a4f86c1d5c09</guid>
+<description>Venue: Gasa Gasa | Date: Thursday, December 10 | Time: 9:00pm</description>
+<pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Sari Jordan — Good Measure at The Barnett</title>

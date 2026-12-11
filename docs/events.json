@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-10T09:34:39.568983+00:00",
-  "count": 75,
+  "generated_at": "2026-12-11T05:51:28.649135+00:00",
+  "count": 79,
   "events": [
     {
       "id": "cd9486c5b50d782d9a609124ee39feee88bc84ea",
@@ -281,6 +281,42 @@
       "description": "Venue: Buffa's | Date: Thursday, December 10 | Time: 8:00pm"
     },
     {
+      "id": "bc52b04bf3b12763df977a21100ee2128eb17dd5",
+      "source": "wwoz",
+      "title": "The Experience",
+      "venue": "Caf\u00e9 Istanbul",
+      "venue_url": "https://www.wwoz.org/organizations/cafe-istanbul",
+      "event_url": "https://www.wwoz.org/events/1423526",
+      "date_text": "Thursday, December 10",
+      "time_text": "8:00pm",
+      "start": "2026-12-10T20:00:00+00:00",
+      "description": "Venue: Caf\u00e9 Istanbul | Date: Thursday, December 10 | Time: 8:00pm"
+    },
+    {
+      "id": "0923f1ff553b837819c75316706ceffe8f80896a",
+      "source": "wwoz",
+      "title": "Dana Abbott",
+      "venue": "Caf\u00e9 Negril",
+      "venue_url": "https://www.wwoz.org/organizations/cafe-negril",
+      "event_url": "https://www.wwoz.org/events/1423546",
+      "date_text": "Thursday, December 10",
+      "time_text": "6:30pm",
+      "start": "2026-12-10T18:30:00+00:00",
+      "description": "Venue: Caf\u00e9 Negril | Date: Thursday, December 10 | Time: 6:30pm"
+    },
+    {
+      "id": "08ad1b6af085197e83590ce583331bae341de8f7",
+      "source": "wwoz",
+      "title": "Sierra Green",
+      "venue": "Caf\u00e9 Negril",
+      "venue_url": "https://www.wwoz.org/organizations/cafe-negril",
+      "event_url": "https://www.wwoz.org/events/1423551",
+      "date_text": "Thursday, December 10",
+      "time_text": "10:00pm",
+      "start": "2026-12-10T22:00:00+00:00",
+      "description": "Venue: Caf\u00e9 Negril | Date: Thursday, December 10 | Time: 10:00pm"
+    },
+    {
       "id": "12478d8cc68276639848d0401071fa712d27e8e2",
       "source": "wwoz",
       "title": "Writer's Round with Joy Clark, Kathryn Rose Wood, Lilli Lewis, & Mikayla Braun",
@@ -435,6 +471,18 @@
       "time_text": "8:00pm",
       "start": "2026-12-10T20:00:00+00:00",
       "description": "Venue: Fritzel's Jazz Club | Date: Thursday, December 10 | Time: 8:00pm"
+    },
+    {
+      "id": "2e18421420a105e8b000786526f7a4f86c1d5c09",
+      "source": "wwoz",
+      "title": "Escape-ism + Benni + Banana Creems Sound Machine",
+      "venue": "Gasa Gasa",
+      "venue_url": "https://www.wwoz.org/organizations/gasa-gasa",
+      "event_url": "https://www.wwoz.org/events/1423516",
+      "date_text": "Thursday, December 10",
+      "time_text": "9:00pm",
+      "start": "2026-12-10T21:00:00+00:00",
+      "description": "Venue: Gasa Gasa | Date: Thursday, December 10 | Time: 9:00pm"
     },
     {
       "id": "d46446178837abc968b0df5a18fd9a19fbc2c325",
