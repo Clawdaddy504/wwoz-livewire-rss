@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:02:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:50:34 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>The Funky Soles — 21st Amendment</title>
@@ -211,6 +211,13 @@
 <pubDate>Wed, 16 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Semi Automatic Transmission Jam Band — Howlin' Wolf - The Den</title>
+<link>https://www.wwoz.org/events/1425056</link>
+<guid isPermaLink="false">d53ce345fa2eaf524b8dba9ce6302989984b2aa8</guid>
+<description>Venue: Howlin' Wolf - The Den | Date: Wednesday, December 16 | Time: 7:00pm</description>
+<pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Monty Banks — Irene's</title>
 <link>https://www.wwoz.org/events/1423821</link>
 <guid isPermaLink="false">cae6478f425253c1462db9824096253d0da21b35</guid>
@@ -230,6 +237,13 @@
 <guid isPermaLink="false">28a4b1ebfede8c0d55801a966093e6f06436500a</guid>
 <description>Venue: Kermit's Tremé Mother-in-Law Lounge | Date: Wednesday, December 16 | Time: 3:00pm</description>
 <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Todd Yannacone — Land of Dreams</title>
+<link>https://www.wwoz.org/events/1424801</link>
+<guid isPermaLink="false">1ba5556a377db5c69ea780d86ae8317170b0516b</guid>
+<description>Venue: Land of Dreams | Date: Wednesday, December 16 | Time: 1:00pm</description>
+<pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Raphael Bas — Lobby Lounge at JW Marriott</title>
