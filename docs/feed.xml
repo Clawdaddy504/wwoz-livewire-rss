@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 17:13:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:02:49 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>The Funky Soles — 21st Amendment</title>
@@ -64,6 +64,13 @@
 <pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
+<title>The Big Easy Boys — BK House &amp; Gardens</title>
+<link>https://www.wwoz.org/events/1424636</link>
+<guid isPermaLink="false">5d393656f7eb099c918600917b4c5f5e46e44be1</guid>
+<description>Venue: BK House &amp; Gardens | Date: Wednesday, December 16 | Time: 6:30pm</description>
+<pubDate>Wed, 16 Dec 2026 18:30:00 +0000</pubDate>
+</item>
+<item>
 <title>Kota Dosa — Blue Nile</title>
 <link>https://www.wwoz.org/events/1417356</link>
 <guid isPermaLink="false">ffa44cbd606c8f577731c67158a5f814f1c21f70</guid>
@@ -104,13 +111,6 @@
 <guid isPermaLink="false">9768d8376351994e9298425db63a8d25fd29a17d</guid>
 <description>Venue: Café Negril | Date: Wednesday, December 16 | Time: 6:00pm</description>
 <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Blues at Work — Café Negril</title>
-<link>https://www.wwoz.org/events/1423621</link>
-<guid isPermaLink="false">673cb263d44db884f61a2fb4f1eb621c320ac0cf</guid>
-<description>Venue: Café Negril | Date: Wednesday, December 16 | Time: 9:30pm</description>
-<pubDate>Wed, 16 Dec 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Les Getrex — Cajun Boil House</title>

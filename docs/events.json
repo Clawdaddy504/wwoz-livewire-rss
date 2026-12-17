@@ -1,7 +1,7 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-16T17:13:04.293356+00:00",
+  "generated_at": "2026-12-17T00:02:49.449121+00:00",
   "count": 63,
   "events": [
     {
@@ -101,6 +101,18 @@
       "description": "Venue: BJ's Lounge | Date: Wednesday, December 16 | Time: 9:00pm"
     },
     {
+      "id": "5d393656f7eb099c918600917b4c5f5e46e44be1",
+      "source": "wwoz",
+      "title": "The Big Easy Boys",
+      "venue": "BK House & Gardens",
+      "venue_url": "https://www.wwoz.org/organizations/bk-house-gardens",
+      "event_url": "https://www.wwoz.org/events/1424636",
+      "date_text": "Wednesday, December 16",
+      "time_text": "6:30pm",
+      "start": "2026-12-16T18:30:00+00:00",
+      "description": "Venue: BK House & Gardens | Date: Wednesday, December 16 | Time: 6:30pm"
+    },
+    {
       "id": "ffa44cbd606c8f577731c67158a5f814f1c21f70",
       "source": "wwoz",
       "title": "Kota Dosa",
@@ -171,18 +183,6 @@
       "time_text": "6:00pm",
       "start": "2026-12-16T18:00:00+00:00",
       "description": "Venue: Caf\u00e9 Negril | Date: Wednesday, December 16 | Time: 6:00pm"
-    },
-    {
-      "id": "673cb263d44db884f61a2fb4f1eb621c320ac0cf",
-      "source": "wwoz",
-      "title": "Blues at Work",
-      "venue": "Caf\u00e9 Negril",
-      "venue_url": "https://www.wwoz.org/organizations/cafe-negril",
-      "event_url": "https://www.wwoz.org/events/1423621",
-      "date_text": "Wednesday, December 16",
-      "time_text": "9:30pm",
-      "start": "2026-12-16T21:30:00+00:00",
-      "description": "Venue: Caf\u00e9 Negril | Date: Wednesday, December 16 | Time: 9:30pm"
     },
     {
       "id": "9eb0d4f419d327d5b3f7734558b05adc478c1739",
