@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:42:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:57:57 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>John Lisi &amp; Delta Funk — 21st Amendment</title>
@@ -589,11 +589,11 @@
 <pubDate>Fri, 18 Dec 2026 20:45:00 +0000</pubDate>
 </item>
 <item>
-<title>The Last 2016 Party of 2026 ft. DJ Sunnie — Rabbit Hole, The</title>
+<title>Now That's What I Call a Rave!!! — Rabbit Hole, The</title>
 <link>https://www.wwoz.org/events/1424641</link>
-<guid isPermaLink="false">c8792c38015566f0be551a091ed08a51f6e80dde</guid>
-<description>Venue: Rabbit Hole, The | Date: Friday, December 18 | Time: 9:00pm</description>
-<pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
+<guid isPermaLink="false">f3e67cd881e94110d3b27c015dcfc62950327701</guid>
+<description>Venue: Rabbit Hole, The | Date: Friday, December 18 | Time: 10:00pm</description>
+<pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Hygge Holdiay Market with Live Music by Mira Lazuli — Railyard NOLA</title>
@@ -657,6 +657,41 @@
 <guid isPermaLink="false">e37d9000b2837a9098600983780fa56851a9a60e</guid>
 <description>Venue: Special Venue | Date: Friday, December 18 | Time: 7:00pm</description>
 <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Paradise Jazz Band — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1425686</link>
+<guid isPermaLink="false">7668ec108d40cfa37c3a3873e64cfd743590481b</guid>
+<description>Venue: Spotted Cat | Date: Friday, December 18 | Time: 2:00pm</description>
+<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>New Orleans Cottonmouth Kings — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1425691</link>
+<guid isPermaLink="false">99076588154c84cef3fbcd1c1bfaedd6283ab072</guid>
+<description>Venue: Spotted Cat | Date: Friday, December 18 | Time: 6:00pm</description>
+<pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Panorama Jazz Band — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1425706</link>
+<guid isPermaLink="false">7d150921a7e4866d320c49355452db95dc8fd6dc</guid>
+<description>Venue: Spotted Cat | Date: Friday, December 18 | Time: 6:00pm</description>
+<pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Vegas Cola Band — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1425696</link>
+<guid isPermaLink="false">6eec38a5cec212c798dcd5d9cb30688864fd8434</guid>
+<description>Venue: Spotted Cat | Date: Friday, December 18 | Time: 10:00pm</description>
+<pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Colin Davis &amp; Night People — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1425711</link>
+<guid isPermaLink="false">3f62ff677ea6b5837c11db7b9332110b5e563b58</guid>
+<description>Venue: Spotted Cat | Date: Friday, December 18 | Time: 10:00pm</description>
+<pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Steamboat Stompers — Steamboat Natchez</title>

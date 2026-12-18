@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-18T17:42:26.839186+00:00",
-  "count": 103,
+  "generated_at": "2026-12-18T21:57:57.485069+00:00",
+  "count": 108,
   "events": [
     {
       "id": "c45157e31f3c593a62d64ddb61a4084fbeae2753",
@@ -1001,16 +1001,16 @@
       "description": "Venue: Preservation Hall | Date: Friday, December 18 | Time: 8:45pm"
     },
     {
-      "id": "c8792c38015566f0be551a091ed08a51f6e80dde",
+      "id": "f3e67cd881e94110d3b27c015dcfc62950327701",
       "source": "wwoz",
-      "title": "The Last 2016 Party of 2026 ft. DJ Sunnie",
+      "title": "Now That's What I Call a Rave!!!",
       "venue": "Rabbit Hole, The",
       "venue_url": "https://www.wwoz.org/organizations/rabbit-hole",
       "event_url": "https://www.wwoz.org/events/1424641",
       "date_text": "Friday, December 18",
-      "time_text": "9:00pm",
-      "start": "2026-12-18T21:00:00+00:00",
-      "description": "Venue: Rabbit Hole, The | Date: Friday, December 18 | Time: 9:00pm"
+      "time_text": "10:00pm",
+      "start": "2026-12-18T22:00:00+00:00",
+      "description": "Venue: Rabbit Hole, The | Date: Friday, December 18 | Time: 10:00pm"
     },
     {
       "id": "fc38f836a9f4f0fe88ca079f90269fb36fea1cc7",
@@ -1119,6 +1119,66 @@
       "time_text": "7:00pm",
       "start": "2026-12-18T19:00:00+00:00",
       "description": "Venue: Special Venue | Date: Friday, December 18 | Time: 7:00pm"
+    },
+    {
+      "id": "7668ec108d40cfa37c3a3873e64cfd743590481b",
+      "source": "wwoz",
+      "title": "Paradise Jazz Band",
+      "venue": "Spotted Cat",
+      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
+      "event_url": "https://www.wwoz.org/events/1425686",
+      "date_text": "Friday, December 18",
+      "time_text": "2:00pm",
+      "start": "2026-12-18T14:00:00+00:00",
+      "description": "Venue: Spotted Cat | Date: Friday, December 18 | Time: 2:00pm"
+    },
+    {
+      "id": "99076588154c84cef3fbcd1c1bfaedd6283ab072",
+      "source": "wwoz",
+      "title": "New Orleans Cottonmouth Kings",
+      "venue": "Spotted Cat",
+      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
+      "event_url": "https://www.wwoz.org/events/1425691",
+      "date_text": "Friday, December 18",
+      "time_text": "6:00pm",
+      "start": "2026-12-18T18:00:00+00:00",
+      "description": "Venue: Spotted Cat | Date: Friday, December 18 | Time: 6:00pm"
+    },
+    {
+      "id": "7d150921a7e4866d320c49355452db95dc8fd6dc",
+      "source": "wwoz",
+      "title": "Panorama Jazz Band",
+      "venue": "Spotted Cat",
+      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
+      "event_url": "https://www.wwoz.org/events/1425706",
+      "date_text": "Friday, December 18",
+      "time_text": "6:00pm",
+      "start": "2026-12-18T18:00:00+00:00",
+      "description": "Venue: Spotted Cat | Date: Friday, December 18 | Time: 6:00pm"
+    },
+    {
+      "id": "6eec38a5cec212c798dcd5d9cb30688864fd8434",
+      "source": "wwoz",
+      "title": "Vegas Cola Band",
+      "venue": "Spotted Cat",
+      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
+      "event_url": "https://www.wwoz.org/events/1425696",
+      "date_text": "Friday, December 18",
+      "time_text": "10:00pm",
+      "start": "2026-12-18T22:00:00+00:00",
+      "description": "Venue: Spotted Cat | Date: Friday, December 18 | Time: 10:00pm"
+    },
+    {
+      "id": "3f62ff677ea6b5837c11db7b9332110b5e563b58",
+      "source": "wwoz",
+      "title": "Colin Davis & Night People",
+      "venue": "Spotted Cat",
+      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
+      "event_url": "https://www.wwoz.org/events/1425711",
+      "date_text": "Friday, December 18",
+      "time_text": "10:00pm",
+      "start": "2026-12-18T22:00:00+00:00",
+      "description": "Venue: Spotted Cat | Date: Friday, December 18 | Time: 10:00pm"
     },
     {
       "id": "9b88dc649acaa1ef0b7778a38edf109ce8fc108e",
