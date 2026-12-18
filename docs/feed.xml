@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 09:34:01 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 17:42:26 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>John Lisi &amp; Delta Funk — 21st Amendment</title>
@@ -533,7 +533,7 @@
 <pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Basch Jernigan Trio — Old Point Bar</title>
+<title>The Basch Jernigan Band — Old Point Bar</title>
 <link>https://www.wwoz.org/events/1421516</link>
 <guid isPermaLink="false">4b11e8e75a3710e1a8cbd3b8c64ed7073524a3d5</guid>
 <description>Venue: Old Point Bar | Date: Friday, December 18 | Time: 8:30pm</description>
