@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:16:40 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:39:12 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>Coyote Anderson Duo — 21st Amendment</title>
@@ -27,6 +27,13 @@
 <guid isPermaLink="false">f4790498e1024f11dc513b64d18a3df7912a3280</guid>
 <description>Venue: 30/90 | Date: Monday, December 21 | Time: 9:00pm</description>
 <pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Betsy Propane's Smoke Show Cabaret — AllWays Lounge</title>
+<link>https://www.wwoz.org/events/1425956</link>
+<guid isPermaLink="false">c04e72f1abca2db56f7a1889b58c252da63714d3</guid>
+<description>Venue: AllWays Lounge | Date: Monday, December 21 | Time: 7:00pm</description>
+<pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Decaturadio — Apple Barrel</title>
@@ -171,9 +178,9 @@
 <item>
 <title>Legacy Jazz Band — Favela Chic</title>
 <link>https://www.wwoz.org/events/1423071</link>
-<guid isPermaLink="false">c998be3bf7a1efee84cc6101e8da7967c4c9c4b4</guid>
-<description>Venue: Favela Chic | Date: Monday, December 21 | Time: 7:30pm</description>
-<pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+<guid isPermaLink="false">e9b64ce035f40cb39357a458ed4c68ff0517d01f</guid>
+<description>Venue: Favela Chic | Date: Monday, December 21 | Time: 8:00pm</description>
+<pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Tin Men — Fritzel's Jazz Club</title>

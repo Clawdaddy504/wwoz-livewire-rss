@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-21T15:16:40.036356+00:00",
-  "count": 61,
+  "generated_at": "2026-12-21T22:39:12.665932+00:00",
+  "count": 62,
   "events": [
     {
       "id": "a77fd1acbe1c3e3078673aa069441d4fd7ca6e89",
@@ -39,6 +39,18 @@
       "time_text": "9:00pm",
       "start": "2026-12-21T21:00:00+00:00",
       "description": "Venue: 30/90 | Date: Monday, December 21 | Time: 9:00pm"
+    },
+    {
+      "id": "c04e72f1abca2db56f7a1889b58c252da63714d3",
+      "source": "wwoz",
+      "title": "Betsy Propane's Smoke Show Cabaret",
+      "venue": "AllWays Lounge",
+      "venue_url": "https://www.wwoz.org/organizations/allways-lounge",
+      "event_url": "https://www.wwoz.org/events/1425956",
+      "date_text": "Monday, December 21",
+      "time_text": "7:00pm",
+      "start": "2026-12-21T19:00:00+00:00",
+      "description": "Venue: AllWays Lounge | Date: Monday, December 21 | Time: 7:00pm"
     },
     {
       "id": "7a94375102eb0b306539dcbace5826f23878ab4a",
@@ -281,16 +293,16 @@
       "description": "Venue: Fat Catz | Date: Monday, December 21 | Time: 7:15pm"
     },
     {
-      "id": "c998be3bf7a1efee84cc6101e8da7967c4c9c4b4",
+      "id": "e9b64ce035f40cb39357a458ed4c68ff0517d01f",
       "source": "wwoz",
       "title": "Legacy Jazz Band",
       "venue": "Favela Chic",
       "venue_url": "https://www.wwoz.org/organizations/favela-chic",
       "event_url": "https://www.wwoz.org/events/1423071",
       "date_text": "Monday, December 21",
-      "time_text": "7:30pm",
-      "start": "2026-12-21T19:30:00+00:00",
-      "description": "Venue: Favela Chic | Date: Monday, December 21 | Time: 7:30pm"
+      "time_text": "8:00pm",
+      "start": "2026-12-21T20:00:00+00:00",
+      "description": "Venue: Favela Chic | Date: Monday, December 21 | Time: 8:00pm"
     },
     {
       "id": "3d0d8ef23ebddbc0ae4e0f94c5d08def42929cfe",
