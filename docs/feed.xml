@@ -5,364 +5,301 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:19:01 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:29:19 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
-<title>Jake Landry's Xmas Sing-Along — 30/90</title>
-<link>https://www.wwoz.org/events/1423426</link>
-<guid isPermaLink="false">e16652ce807b056663afdf39bbff48df985a608a</guid>
-<description>Venue: 30/90 | Date: Thursday, December 24 | Time: 5:00pm</description>
-<pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+<title>Frequency Koneckt — 30/90</title>
+<link>https://www.wwoz.org/events/1423281</link>
+<guid isPermaLink="false">051feb2f9bae731be5a4bf95798adf104e2708a6</guid>
+<description>Venue: 30/90 | Date: Friday, December 25 | Time: 8:00pm</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Kim In the Wind — 30/90</title>
-<link>https://www.wwoz.org/events/1423266</link>
-<guid isPermaLink="false">0196f9eb3f13008dba6db03ca2ba3f84946fb1af</guid>
-<description>Venue: 30/90 | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<title>T. Cherrelle &amp; Lou's Bayou — 30/90</title>
+<link>https://www.wwoz.org/events/1423286</link>
+<guid isPermaLink="false">bcf45775340e50779edd7c3ea631e5f0eb932ef7</guid>
+<description>Venue: 30/90 | Date: Friday, December 25 | Time: 11:00pm</description>
+<pubDate>Fri, 25 Dec 2026 23:00:00 +0000</pubDate>
 </item>
 <item>
-<title>J.J. &amp; the A-Ok's — Bamboula's</title>
-<link>https://www.wwoz.org/events/1422621</link>
-<guid isPermaLink="false">6ff65daba5478accafcbdc3343e4f6ae3b979425</guid>
-<description>Venue: Bamboula's | Date: Thursday, December 24 | Time: 12:00pm</description>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<title>Willie with Johnny Mastro — Apple Barrel</title>
+<link>https://www.wwoz.org/events/1425661</link>
+<guid isPermaLink="false">5c019c1661d4efaca5875f0f94f91aafd9bd3b67</guid>
+<description>Venue: Apple Barrel | Date: Friday, December 25 | Time: 9:00pm</description>
+<pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Wolfe Johns Band — Bamboula's</title>
-<link>https://www.wwoz.org/events/1422411</link>
-<guid isPermaLink="false">ee17ddef22328d96965c8bd003b74fc5b26939b1</guid>
-<description>Venue: Bamboula's | Date: Thursday, December 24 | Time: 5:30pm</description>
-<pubDate>Thu, 24 Dec 2026 17:30:00 +0000</pubDate>
+<title>Les Getrex &amp; Creole Cookin' — Bamboula's</title>
+<link>https://www.wwoz.org/events/1414586</link>
+<guid isPermaLink="false">d0640de9958c180d66fc3ed4377264bdb6002dee</guid>
+<description>Venue: Bamboula's | Date: Friday, December 25 | Time: 6:30pm</description>
+<pubDate>Fri, 25 Dec 2026 18:30:00 +0000</pubDate>
 </item>
 <item>
-<title>A Merry Yuletide ClownMas — Bar Redux</title>
-<link>https://www.wwoz.org/events/1423201</link>
-<guid isPermaLink="false">f2f0f9392bb370e60e276c00177bc0f1991090e0</guid>
-<description>Venue: Bar Redux | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<title>Kermit's Crazy Cool Christmas with Kermit Ruffins &amp; the BBQ Swingers — Blue Nile</title>
+<link>https://www.wwoz.org/events/1417361</link>
+<guid isPermaLink="false">e805425a34c270fe7e98429bd9f099a787f6b1b3</guid>
+<description>Venue: Blue Nile | Date: Friday, December 25 | Time: 10:00pm</description>
+<pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Nina Hungerland — Bourbon O Bar at The Bourbon Orleans Hotel</title>
-<link>https://www.wwoz.org/events/1421586</link>
-<guid isPermaLink="false">b14214a2b697bf6b648490ccbbc9ebb07db14ed8</guid>
-<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Thursday, December 24 | Time: 4:00pm</description>
-<pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+<title>April Spain — Bourbon O Bar at The Bourbon Orleans Hotel</title>
+<link>https://www.wwoz.org/events/1421726</link>
+<guid isPermaLink="false">94b6037f28af6315536eea57327fcc3cb26eab67</guid>
+<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Friday, December 25 | Time: 4:00pm</description>
+<pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Big Mike &amp; The R&amp;B Kings — Bourbon O Bar at The Bourbon Orleans Hotel</title>
-<link>https://www.wwoz.org/events/1421701</link>
-<guid isPermaLink="false">3d15d531add001681b962b5e5d693cd44462906c</guid>
-<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Sciryn — Bourbon Street Drinkery</title>
-<link>https://www.wwoz.org/events/1424311</link>
-<guid isPermaLink="false">795b483cc4b0d062ed379f988ed1060378780ff0</guid>
-<description>Venue: Bourbon Street Drinkery | Date: Thursday, December 24 | Time: 11:00am</description>
-<pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+<title>Sam Forshey — Bourbon Street Drinkery</title>
+<link>https://www.wwoz.org/events/1424316</link>
+<guid isPermaLink="false">ec7c3632b66c5214ba618779c2d0c41dbce5de67</guid>
+<description>Venue: Bourbon Street Drinkery | Date: Friday, December 25 | Time: 11:00am</description>
+<pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Angelica Willey &amp; The Selection — Bourbon Street Drinkery</title>
-<link>https://www.wwoz.org/events/1424271</link>
-<guid isPermaLink="false">f25dd2dca0aa1e757cc8f03bb624019264ee5fa5</guid>
-<description>Venue: Bourbon Street Drinkery | Date: Thursday, December 24 | Time: 2:30pm</description>
-<pubDate>Thu, 24 Dec 2026 14:30:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1424276</link>
+<guid isPermaLink="false">50f8e561f217013774f4790fc714ed42ddc6f767</guid>
+<description>Venue: Bourbon Street Drinkery | Date: Friday, December 25 | Time: 2:30pm</description>
+<pubDate>Fri, 25 Dec 2026 14:30:00 +0000</pubDate>
 </item>
 <item>
 <title>The Hoz Effect — Bourbon Street Drinkery</title>
-<link>https://www.wwoz.org/events/1424246</link>
-<guid isPermaLink="false">b098e11a7ab3666bc4a0bd13a74182a6486b2e8b</guid>
-<description>Venue: Bourbon Street Drinkery | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1424251</link>
+<guid isPermaLink="false">bca62de43f2f997cee89295ec7da297ef527726f</guid>
+<description>Venue: Bourbon Street Drinkery | Date: Friday, December 25 | Time: 8:00pm</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Tom McDermott — Buffa's</title>
-<link>https://www.wwoz.org/events/1419911</link>
-<guid isPermaLink="false">11bf6bb24f7ea6d441e325e3d0676eef40d45691</guid>
-<description>Venue: Buffa's | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<title>Blackdog — Café Negril</title>
+<link>https://www.wwoz.org/events/1423661</link>
+<guid isPermaLink="false">44b3dbd0cb351af39ea36e1fd6199557f9416b8e</guid>
+<description>Venue: Café Negril | Date: Friday, December 25 | Time: 6:30pm</description>
+<pubDate>Fri, 25 Dec 2026 18:30:00 +0000</pubDate>
 </item>
 <item>
-<title>John Lisi &amp; Delta Funk — Café Negril</title>
-<link>https://www.wwoz.org/events/1423671</link>
-<guid isPermaLink="false">773a4c431bc9ed5302bec1bbae9b1c1441579f54</guid>
-<description>Venue: Café Negril | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<title>Ado Soul &amp; the Tribe — Café Negril</title>
+<link>https://www.wwoz.org/events/1423726</link>
+<guid isPermaLink="false">a70ebca521491e9c82ecc3d80059793631a03a23</guid>
+<description>Venue: Café Negril | Date: Friday, December 25 | Time: 9:30pm</description>
+<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Ricky Knight Jazz Quartet — Crescent City Brewhouse</title>
-<link>https://www.wwoz.org/events/1416826</link>
-<guid isPermaLink="false">e47f846b212e5aa4df78fc48e291cf3791aebb5d</guid>
-<description>Venue: Crescent City Brewhouse | Date: Thursday, December 24 | Time: 6:00pm</description>
-<pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Soulful Christmas: Robin Barnes &amp; Friends — d.b.a.</title>
-<link>https://www.wwoz.org/events/1414366</link>
-<guid isPermaLink="false">b99e920762d913543f5f205f067c4104fb978e49</guid>
-<description>Venue: d.b.a. | Date: Thursday, December 24 | Time: 7:00pm</description>
-<pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+<title>The Nayo Jones Experience — Carousel Bar &amp; Lounge at Hotel Monteleone</title>
+<link>https://www.wwoz.org/events/1426986</link>
+<guid isPermaLink="false">bebaf929eb5ae7c500c05fb835908753028888f4</guid>
+<description>Venue: Carousel Bar &amp; Lounge at Hotel Monteleone | Date: Friday, December 25 | Time: 9:00pm</description>
+<pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Jeremy Davenport — Davenport Lounge at The Ritz-Carlton</title>
-<link>https://www.wwoz.org/events/1410281</link>
-<guid isPermaLink="false">c2d8a52933025a1dd873142bc95ab030518c9ec0</guid>
-<description>Venue: Davenport Lounge at The Ritz-Carlton | Date: Thursday, December 24 | Time: 5:30pm</description>
-<pubDate>Thu, 24 Dec 2026 17:30:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1410306</link>
+<guid isPermaLink="false">f5b8894a07bb536a346fb441eb6761fde6e81655</guid>
+<description>Venue: Davenport Lounge at The Ritz-Carlton | Date: Friday, December 25 | Time: 8:00pm</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Jake Gartenstein — Double Dealer at the Orpheum Theater</title>
-<link>https://www.wwoz.org/events/1417251</link>
-<guid isPermaLink="false">b588d2b39cbeb18b163889426aef1e1594e86c1a</guid>
-<description>Venue: Double Dealer at the Orpheum Theater | Date: Thursday, December 24 | Time: 9:00pm</description>
-<pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
+<title>Joplin Parnell — Dos Jefes</title>
+<link>https://www.wwoz.org/events/1417106</link>
+<guid isPermaLink="false">c8c1c01939f049d364c7c03fe4acec77a1b1d822</guid>
+<description>Venue: Dos Jefes | Date: Friday, December 25 | Time: 9:00pm</description>
+<pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Thee Tim Brown Arrangement — Favela Chic</title>
-<link>https://www.wwoz.org/events/1422736</link>
-<guid isPermaLink="false">61d7046dd288604d1237c8b4ab29ac3698635b1c</guid>
-<description>Venue: Favela Chic | Date: Thursday, December 24 | Time: 7:00pm</description>
-<pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+<title>Jass Hysteria — Favela Chic</title>
+<link>https://www.wwoz.org/events/1423081</link>
+<guid isPermaLink="false">5612ae1dd18e854f617f5dfb021dd70af06a92bc</guid>
+<description>Venue: Favela Chic | Date: Friday, December 25 | Time: 4:00pm</description>
+<pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Richard "Piano" Scott — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1419036</link>
-<guid isPermaLink="false">072e4f6cd24d99ba80c1550d68595fd4eb48c4d8</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Thursday, December 24 | Time: 12:00pm</description>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<title>J.A.M. Brass Band — Favela Chic</title>
+<link>https://www.wwoz.org/events/1422761</link>
+<guid isPermaLink="false">324046b097874f080a6193fb62d27c9294926612</guid>
+<description>Venue: Favela Chic | Date: Friday, December 25 | Time: 7:00pm</description>
+<pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Doyle Cooper Band — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1419061</link>
-<guid isPermaLink="false">286136bd4652e0073f4a9ab6d4553525ea775681</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Thursday, December 24 | Time: 2:00pm</description>
-<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<title>Sam Friend Band — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1418961</link>
+<guid isPermaLink="false">8aba68f30ee44c9fbea00c56212335a8c5048f60</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, December 25 | Time: 3:00pm</description>
+<pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>John Saavedra Band — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1419081</link>
-<guid isPermaLink="false">21ac0e80d7d6d14ed3b50cacdd97889213a5118f</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Thursday, December 24 | Time: 5:00pm</description>
-<pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+<title>Sazerac Jazz Band — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1418971</link>
+<guid isPermaLink="false">937200e137002f66290d66ca1ec404fa9b7b16dd</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, December 25 | Time: 6:00pm</description>
+<pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Fritzel's All Star Band with the Gunhild Carling Family Band — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1419091</link>
-<guid isPermaLink="false">2173c6da9b632f7451d71eb7cd179b8e9c9aa79f</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1419001</link>
+<guid isPermaLink="false">1fc41775bfe5268efa7489fe34083bdc5a2e059c</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, December 25 | Time: 9:00pm</description>
+<pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Monty Banks — Irene's</title>
-<link>https://www.wwoz.org/events/1423846</link>
-<guid isPermaLink="false">333c59e2d51f3b7e1f5c853e9f4af93a2b5af197</guid>
-<description>Venue: Irene's | Date: Thursday, December 24 | Time: 6:00pm</description>
-<pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+<title>Adrian Pasillas presents A Latin Techno Christmas — Gasa Gasa</title>
+<link>https://www.wwoz.org/events/1424061</link>
+<guid isPermaLink="false">85916763ab6654c2a869fef1ff51a1274667c965</guid>
+<description>Venue: Gasa Gasa | Date: Friday, December 25 | Time: 10:00pm</description>
+<pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Piano Happy Hour with Kyle Cripps — Jazz Playhouse</title>
-<link>https://www.wwoz.org/events/1413756</link>
-<guid isPermaLink="false">cf79b1cab88a60ea11446b24aa3e6e3b428be4d5</guid>
-<description>Venue: Jazz Playhouse | Date: Thursday, December 24 | Time: 4:00pm</description>
-<pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+<title>Rik Slave’s Darklounge Ministries — Holy Diver</title>
+<link>https://www.wwoz.org/events/1419441</link>
+<guid isPermaLink="false">37e0d93505a9cda5493769fe3253536ad74c196b</guid>
+<description>Venue: Holy Diver | Date: Friday, December 25 | Time: 8:00pm</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Brass-A-Holics — Jazz Playhouse</title>
-<link>https://www.wwoz.org/events/1413476</link>
-<guid isPermaLink="false">82e46e256d5ee5eb55a3843c589e1157b8d2626e</guid>
-<description>Venue: Jazz Playhouse | Date: Thursday, December 24 | Time: 7:30pm</description>
-<pubDate>Thu, 24 Dec 2026 19:30:00 +0000</pubDate>
+<title>Happy Hour with Michael Torregano — Jazz Playhouse</title>
+<link>https://www.wwoz.org/events/1413961</link>
+<guid isPermaLink="false">07df0090ca2b1dd46629a2828ed288d50fdc4d27</guid>
+<description>Venue: Jazz Playhouse | Date: Friday, December 25 | Time: 4:00pm</description>
+<pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Soul Rebels — Le Bon Temps Roulé</title>
-<link>https://www.wwoz.org/events/1393236</link>
-<guid isPermaLink="false">b15245617573af4c9e674ac75ea9efe9b0f0b52d</guid>
-<description>Venue: Le Bon Temps Roulé | Date: Thursday, December 24 | Time: 11:00pm</description>
-<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+<title>Trixie Minx’s ‘Tease the Season’ Burlesque Ballroom ft. Romy Kaye &amp; the Mercy Buckets — Jazz Playhouse</title>
+<link>https://www.wwoz.org/events/1413551</link>
+<guid isPermaLink="false">566556de20be32b541481ba0c300ef8472b83533</guid>
+<description>Venue: Jazz Playhouse | Date: Friday, December 25 | Time: 8:00pm</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Jamil Sharif &amp; His New Orleans Extravaganza — Mahogany Jazz Hall</title>
-<link>https://www.wwoz.org/events/1417751</link>
-<guid isPermaLink="false">2a6b22c12fe64eca79e645b5230e399d50fce564</guid>
-<description>Venue: Mahogany Jazz Hall | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<title>Trixie Minx’s ‘Tease the Season’ Burlesque Ballroom ft. Romy Kaye &amp; the Mercy Buckets — Jazz Playhouse</title>
+<link>https://www.wwoz.org/events/1413586</link>
+<guid isPermaLink="false">283fda34d915d022874e69a4b2919b05caf66581</guid>
+<description>Venue: Jazz Playhouse | Date: Friday, December 25 | Time: 9:30pm</description>
+<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Danny Rubio &amp; the Catahoula Music Company ft. Jack Pritchett — Maison Bourbon Jazz Club</title>
-<link>https://www.wwoz.org/events/1404521</link>
-<guid isPermaLink="false">fe084bf644b5fe8a01eee1f832d703fe9f4fd7de</guid>
-<description>Venue: Maison Bourbon Jazz Club | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
+<title>Delfeayo Marsalis Quintet — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1417776</link>
+<guid isPermaLink="false">1769998813a21b3d74bd80a010665286e38b6be2</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Friday, December 25 | Time: 7:00pm</description>
+<pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Giselle Anguizola Trio — May Baily's Place</title>
-<link>https://www.wwoz.org/events/1422671</link>
-<guid isPermaLink="false">a5b30b2ec8614215486db3ca4b13f35205ab11ae</guid>
-<description>Venue: May Baily's Place | Date: Thursday, December 24 | Time: 8:30pm</description>
-<pubDate>Thu, 24 Dec 2026 20:30:00 +0000</pubDate>
+<title>Mahogany Hall Jazz Band ft. Mike Fulton with Midnight Burlesque — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1417796</link>
+<guid isPermaLink="false">6b8c89c3962f233ae18e1257284ff793d548fb01</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Friday, December 25 | Time: 9:30pm</description>
+<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Jingle All the Gay — New Marigny Theatre</title>
-<link>https://www.wwoz.org/events/1426126</link>
-<guid isPermaLink="false">fd9f662b5451be8056e0d9e986628116afad9ab9</guid>
-<description>Venue: New Marigny Theatre | Date: Thursday, December 24 | Time: 7:00pm</description>
-<pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+<title>Kid Merv — Maison Bourbon Jazz Club</title>
+<link>https://www.wwoz.org/events/1418456</link>
+<guid isPermaLink="false">7dfce03b709beb6e518c5ac184bc74b9770d4dad</guid>
+<description>Venue: Maison Bourbon Jazz Club | Date: Friday, December 25 | Time: 2:00pm</description>
+<pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Alicia Renee aka "Blue Eyes" — New Orleans Jazz National Historical Park</title>
-<link>https://www.wwoz.org/events/1419321</link>
-<guid isPermaLink="false">3788595c41dd0f8813e0ad5b851da97aa7c2b048</guid>
-<description>Venue: New Orleans Jazz National Historical Park | Date: Thursday, December 24 | Time: 3:00pm</description>
-<pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+<title>The Leroy Marshall Band — Maison Bourbon Jazz Club</title>
+<link>https://www.wwoz.org/events/1423116</link>
+<guid isPermaLink="false">39499cdc7e3c2ec1d695b86284f4e7c32a16f847</guid>
+<description>Venue: Maison Bourbon Jazz Club | Date: Friday, December 25 | Time: 8:15pm</description>
+<pubDate>Fri, 25 Dec 2026 20:15:00 +0000</pubDate>
 </item>
 <item>
-<title>Lisa Bittick-Lowe &amp; Jim Lockwood — Pat O'Brien's</title>
-<link>https://www.wwoz.org/events/1421321</link>
-<guid isPermaLink="false">6c98c8e0dbe8c934296b16463c45c1dac24c550e</guid>
-<description>Venue: Pat O'Brien's | Date: Thursday, December 24 | Time: 12:30pm</description>
-<pubDate>Thu, 24 Dec 2026 12:30:00 +0000</pubDate>
+<title>George Porter Jr.'s 79th Birthday Show! — Maple Leaf</title>
+<link>https://www.wwoz.org/events/1418646</link>
+<guid isPermaLink="false">3fb31dab19504d102702e867f1ae5047f178bf27</guid>
+<description>Venue: Maple Leaf | Date: Friday, December 25 | Time: 9:00pm</description>
+<pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Creole Christmas: Preservation All-Stars — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1415991</link>
-<guid isPermaLink="false">d567f247c610c092145148f4e54e443059677ad6</guid>
-<description>Venue: Preservation Hall | Date: Thursday, December 24 | Time: 2:30pm</description>
-<pubDate>Thu, 24 Dec 2026 14:30:00 +0000</pubDate>
+<title>Matt Hayden &amp; Lisa Bittick-Lowe + Ben Michaels &amp; Natalie Mae — Pat O'Brien's</title>
+<link>https://www.wwoz.org/events/1421326</link>
+<guid isPermaLink="false">cca2e392fd1e1def747964f7ac7de7df0452c5fe</guid>
+<description>Venue: Pat O'Brien's | Date: Friday, December 25 | Time: 6:00pm</description>
+<pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Creole Christmas: Preservation All-Stars — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416006</link>
-<guid isPermaLink="false">33d576b5084f775420dd0dc0f7bbb9d17af50319</guid>
-<description>Venue: Preservation Hall | Date: Thursday, December 24 | Time: 3:45pm</description>
-<pubDate>Thu, 24 Dec 2026 15:45:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416541</link>
+<guid isPermaLink="false">3306aef54cef3b277c8632eebe7c2ce50122672f</guid>
+<description>Venue: Preservation Hall | Date: Friday, December 25 | Time: 5:00pm</description>
+<pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416141</link>
-<guid isPermaLink="false">48a9a716ce4ea6770c5c50ee2a3b759e7eb0fee1</guid>
-<description>Venue: Preservation Hall | Date: Thursday, December 24 | Time: 5:00pm</description>
-<pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416546</link>
+<guid isPermaLink="false">fe71f1b5ac863d1d06582c4b59de954cc2d6e570</guid>
+<description>Venue: Preservation Hall | Date: Friday, December 25 | Time: 6:15pm</description>
+<pubDate>Fri, 25 Dec 2026 18:15:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416146</link>
-<guid isPermaLink="false">05dfbedfe7b079e029ef994aa661ed862c2bf72a</guid>
-<description>Venue: Preservation Hall | Date: Thursday, December 24 | Time: 6:15pm</description>
-<pubDate>Thu, 24 Dec 2026 18:15:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416551</link>
+<guid isPermaLink="false">9061545eccb8cdb7ae2e435dd11a661cc3c2a59c</guid>
+<description>Venue: Preservation Hall | Date: Friday, December 25 | Time: 7:30pm</description>
+<pubDate>Fri, 25 Dec 2026 19:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416151</link>
-<guid isPermaLink="false">e8b25f31cbd711dff848993fbfd5db872c6484c3</guid>
-<description>Venue: Preservation Hall | Date: Thursday, December 24 | Time: 7:30pm</description>
-<pubDate>Thu, 24 Dec 2026 19:30:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1416556</link>
+<guid isPermaLink="false">55cb7105cfff3214d820fe2a08563724d2696a40</guid>
+<description>Venue: Preservation Hall | Date: Friday, December 25 | Time: 8:45pm</description>
+<pubDate>Fri, 25 Dec 2026 20:45:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1416156</link>
-<guid isPermaLink="false">4158d1b8561bb2dffa5002209aa4c724ae72cbb6</guid>
-<description>Venue: Preservation Hall | Date: Thursday, December 24 | Time: 8:45pm</description>
-<pubDate>Thu, 24 Dec 2026 20:45:00 +0000</pubDate>
+<title>Heaux, Heaux, Heaux ft. DJs Flamingeaux, Blaco, Jake Ryan &amp; More! — Rabbit Hole, The</title>
+<link>https://www.wwoz.org/events/1424661</link>
+<guid isPermaLink="false">cd2f740581f80e73807dba4ef643c0d3c7348c94</guid>
+<description>Venue: Rabbit Hole, The | Date: Friday, December 25 | Time: 9:00pm</description>
+<pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Ugly Holiday Sweater Party ft. DJs Shlomo, Tchoupo, Jamil &amp; More! — Rabbit Hole, The</title>
-<link>https://www.wwoz.org/events/1424656</link>
-<guid isPermaLink="false">bc14cb775c14b4530c9b62383ed3bed2dbc82f52</guid>
-<description>Venue: Rabbit Hole, The | Date: Thursday, December 24 | Time: 9:00pm</description>
-<pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
+<title>Dummy Dumpster Christmas Party — Siberia</title>
+<link>https://www.wwoz.org/events/1424566</link>
+<guid isPermaLink="false">df37904e308eb37ccb20f95fa5829d407a115ba7</guid>
+<description>Venue: Siberia | Date: Friday, December 25 | Time: 10:00pm</description>
+<pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Christmas Eve Jazz Cruise ft. The Dukes of Dixieland — Riverboat City of New Orleans</title>
-<link>https://www.wwoz.org/events/1419756</link>
-<guid isPermaLink="false">08c8a40449e9138e48982720d284fb79f4795781</guid>
-<description>Venue: Riverboat City of New Orleans | Date: Thursday, December 24 | Time: 6:00pm</description>
-<pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+<title>Nina Hungerland — Studio 544</title>
+<link>https://www.wwoz.org/events/1424466</link>
+<guid isPermaLink="false">f6a4175ff992e06b0fc8ec2ba31dbadde1257be0</guid>
+<description>Venue: Studio 544 | Date: Friday, December 25 | Time: 11:00am</description>
+<pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Chris Christy Band — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1425836</link>
-<guid isPermaLink="false">165cd05a197767ca2559ff9ca7ea575bc9cbaf22</guid>
-<description>Venue: Spotted Cat | Date: Thursday, December 24 | Time: 2:00pm</description>
-<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<title>Andrei Ivanoff — Studio 544</title>
+<link>https://www.wwoz.org/events/1424481</link>
+<guid isPermaLink="false">38535e7cd58da1c732289dc828928f77dd61635a</guid>
+<description>Venue: Studio 544 | Date: Friday, December 25 | Time: 2:30pm</description>
+<pubDate>Fri, 25 Dec 2026 14:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Paradise Jazz Band — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1425856</link>
-<guid isPermaLink="false">0c7dccd6a385e8ce1e0f17f9276d60cdb247f3eb</guid>
-<description>Venue: Spotted Cat | Date: Thursday, December 24 | Time: 6:00pm</description>
-<pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+<title>Cancion Franklin — Studio 544</title>
+<link>https://www.wwoz.org/events/1424486</link>
+<guid isPermaLink="false">14fe47e988072587b97d8fdca9747b6cd0fc8bb1</guid>
+<description>Venue: Studio 544 | Date: Friday, December 25 | Time: 8:00pm</description>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Steamboat Stompers — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1419766</link>
-<guid isPermaLink="false">9446ee255a7fb9c6df38c596534d8cf426ac1a39</guid>
-<description>Venue: Steamboat Natchez | Date: Thursday, December 24 | Time: 11:00am</description>
-<pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+<title>Kid Merv — Three Maries Jazz Club at the Omni Royal Orleans</title>
+<link>https://www.wwoz.org/events/1418446</link>
+<guid isPermaLink="false">cd868a312412ad877e586083ce66a3acb6c342c8</guid>
+<description>Venue: Three Maries Jazz Club at the Omni Royal Orleans | Date: Friday, December 25 | Time: 7:00pm</description>
+<pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Steamboat Stompers — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1415651</link>
-<guid isPermaLink="false">8daad315cfe9f4f01fe47f73fdb8075473a87d17</guid>
-<description>Venue: Steamboat Natchez | Date: Thursday, December 24 | Time: 2:00pm</description>
-<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Joey Houck — Studio 544</title>
-<link>https://www.wwoz.org/events/1424446</link>
-<guid isPermaLink="false">268d4df98c1cf862d69a044491866f30d81e1146</guid>
-<description>Venue: Studio 544 | Date: Thursday, December 24 | Time: 12:00pm</description>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Harley Talbot — Studio 544</title>
-<link>https://www.wwoz.org/events/1424436</link>
-<guid isPermaLink="false">345fcd15c6384d5e58e0ba9a157cc81cf1b0f2da</guid>
-<description>Venue: Studio 544 | Date: Thursday, December 24 | Time: 3:30pm</description>
-<pubDate>Thu, 24 Dec 2026 15:30:00 +0000</pubDate>
-</item>
-<item>
-<title>Steve Mignano Band — Studio 544</title>
-<link>https://www.wwoz.org/events/1424461</link>
-<guid isPermaLink="false">8206df3c748d9f32fce54d014652987de16b0806</guid>
-<description>Venue: Studio 544 | Date: Thursday, December 24 | Time: 8:00pm</description>
-<pubDate>Thu, 24 Dec 2026 20:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Kyle Sharamitaro — Three Maries Jazz Club at the Omni Royal Orleans</title>
-<link>https://www.wwoz.org/events/1418436</link>
-<guid isPermaLink="false">fe53b8ceaa4921a99f54c7bf86f97834736ba8a0</guid>
-<description>Venue: Three Maries Jazz Club at the Omni Royal Orleans | Date: Thursday, December 24 | Time: 7:00pm</description>
-<pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Sam Farthing &amp; Zach Valentine — Three Muses</title>
-<link>https://www.wwoz.org/events/1420561</link>
-<guid isPermaLink="false">c8464ebc38d3ddaacec714d899a6237747581f56</guid>
-<description>Venue: Three Muses | Date: Thursday, December 24 | Time: 7:30pm</description>
-<pubDate>Thu, 24 Dec 2026 19:30:00 +0000</pubDate>
+<title>Bad Penny Pleasuremakers — Three Muses</title>
+<link>https://www.wwoz.org/events/1420566</link>
+<guid isPermaLink="false">ef354ffe42543da37d680fcb7e7c22774a3d3019</guid>
+<description>Venue: Three Muses | Date: Friday, December 25 | Time: 7:30pm</description>
+<pubDate>Fri, 25 Dec 2026 19:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Christian Luna &amp; The Lunatics — Tipsy Trumpet</title>
-<link>https://www.wwoz.org/events/1423781</link>
-<guid isPermaLink="false">b2db7bd594996f2a76f5f2f73486986ca989d8b9</guid>
-<description>Venue: Tipsy Trumpet | Date: Thursday, December 24 | Time: 8:45pm</description>
-<pubDate>Thu, 24 Dec 2026 20:45:00 +0000</pubDate>
-</item>
-<item>
-<title>Christmas Eve with Corey Henry &amp; the Treme Funktet — Vaughan's Lounge</title>
-<link>https://www.wwoz.org/events/1425881</link>
-<guid isPermaLink="false">ef732f60b34ee200b5b7f7b0bb9f586a145d1a35</guid>
-<description>Venue: Vaughan's Lounge | Date: Thursday, December 24 | Time: 10:30pm</description>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-</item>
-<item>
-<title>Christmas Candlelight Concert ft. The Dr. Michael White Quartet + The Watson Memorial Choir — Watson Memorial Teaching Ministries Church</title>
-<link>https://www.wwoz.org/events/1424891</link>
-<guid isPermaLink="false">ec680f61e4c9f5ebe8796ff52fde39cfa768ab14</guid>
-<description>Venue: Watson Memorial Teaching Ministries Church | Date: Thursday, December 24 | Time: 7:00pm</description>
-<pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1423786</link>
+<guid isPermaLink="false">9447a223398e42a2f62432e8ace4d196778d6fbf</guid>
+<description>Venue: Tipsy Trumpet | Date: Friday, December 25 | Time: 4:30pm</description>
+<pubDate>Fri, 25 Dec 2026 16:30:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
