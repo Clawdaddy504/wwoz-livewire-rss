@@ -1,7 +1,7 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-29T17:14:46.701776+00:00",
+  "generated_at": "2026-12-29T23:36:14.753017+00:00",
   "count": 61,
   "events": [
     {
@@ -581,16 +581,16 @@
       "description": "Venue: Salon Salon | Date: Tuesday, December 29 | Time: 7:00pm"
     },
     {
-      "id": "7c377495b70ace8cd29028523a8157f180ea4254",
+      "id": "63ad2b282f4ec0c479c220a25f01089999de2c6f",
       "source": "wwoz",
       "title": "Helen Gillet Trio with Doug Garrison & Rex Gregory",
       "venue": "Saturn Bar",
       "venue_url": "https://www.wwoz.org/organizations/saturn-bar",
       "event_url": "https://www.wwoz.org/events/1427006",
       "date_text": "Tuesday, December 29",
-      "time_text": "7:00pm",
-      "start": "2026-12-29T19:00:00+00:00",
-      "description": "Venue: Saturn Bar | Date: Tuesday, December 29 | Time: 7:00pm"
+      "time_text": "9:00pm",
+      "start": "2026-12-29T21:00:00+00:00",
+      "description": "Venue: Saturn Bar | Date: Tuesday, December 29 | Time: 9:00pm"
     },
     {
       "id": "c49588eee1b17d81c6493cd6f3c75c41cc272fb9",

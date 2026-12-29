@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:14:46 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:36:14 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>Dave Hammer — 21st Amendment</title>
@@ -346,9 +346,9 @@
 <item>
 <title>Helen Gillet Trio with Doug Garrison &amp; Rex Gregory — Saturn Bar</title>
 <link>https://www.wwoz.org/events/1427006</link>
-<guid isPermaLink="false">7c377495b70ace8cd29028523a8157f180ea4254</guid>
-<description>Venue: Saturn Bar | Date: Tuesday, December 29 | Time: 7:00pm</description>
-<pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+<guid isPermaLink="false">63ad2b282f4ec0c479c220a25f01089999de2c6f</guid>
+<description>Venue: Saturn Bar | Date: Tuesday, December 29 | Time: 9:00pm</description>
+<pubDate>Tue, 29 Dec 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
 <title>NOLA Resistance — Snug Harbor</title>
