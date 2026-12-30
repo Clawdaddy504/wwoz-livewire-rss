@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 16:59:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:37:33 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>Dr. Sick — 21st Amendment</title>
@@ -127,11 +127,11 @@
 <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Jam-ilton — Café Negril</title>
+<title>Jason Neville Funky Soul Band — Café Negril</title>
 <link>https://www.wwoz.org/events/1423756</link>
-<guid isPermaLink="false">0236e3d2e19edaf4946442fa04c04b86a24a624e</guid>
-<description>Venue: Café Negril | Date: Wednesday, December 30 | Time: 6:00pm</description>
-<pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+<guid isPermaLink="false">409b551163a5bb248d727710f002d4f03812fed2</guid>
+<description>Venue: Café Negril | Date: Wednesday, December 30 | Time: 6:30pm</description>
+<pubDate>Wed, 30 Dec 2026 18:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Sierra Green — Café Negril</title>

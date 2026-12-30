@@ -1,7 +1,7 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2026-12-30T16:59:11.384622+00:00",
+  "generated_at": "2026-12-30T23:37:33.347240+00:00",
   "count": 73,
   "events": [
     {
@@ -209,16 +209,16 @@
       "description": "Venue: Caf\u00e9 Degas | Date: Wednesday, December 30 | Time: 6:00pm"
     },
     {
-      "id": "0236e3d2e19edaf4946442fa04c04b86a24a624e",
+      "id": "409b551163a5bb248d727710f002d4f03812fed2",
       "source": "wwoz",
-      "title": "Jam-ilton",
+      "title": "Jason Neville Funky Soul Band",
       "venue": "Caf\u00e9 Negril",
       "venue_url": "https://www.wwoz.org/organizations/cafe-negril",
       "event_url": "https://www.wwoz.org/events/1423756",
       "date_text": "Wednesday, December 30",
-      "time_text": "6:00pm",
-      "start": "2026-12-30T18:00:00+00:00",
-      "description": "Venue: Caf\u00e9 Negril | Date: Wednesday, December 30 | Time: 6:00pm"
+      "time_text": "6:30pm",
+      "start": "2026-12-30T18:30:00+00:00",
+      "description": "Venue: Caf\u00e9 Negril | Date: Wednesday, December 30 | Time: 6:30pm"
     },
     {
       "id": "73e89a84cc2f5c85ffa4407866eb2dff1f4b35df",
