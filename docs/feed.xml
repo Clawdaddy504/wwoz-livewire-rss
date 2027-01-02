@@ -5,7 +5,7 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 23:35:54 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:09:29 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>John Lisi &amp; Delta Funk — 21st Amendment</title>
@@ -155,6 +155,34 @@
 <pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Richard "Piano" Scott — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432491</link>
+<guid isPermaLink="false">5fdbb82de5c9d2e000e8786e040b32bfafac6386</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 1:00pm</description>
+<pubDate>Thu, 01 Jan 2026 13:00:00 +0000</pubDate>
+</item>
+<item>
+<title>The Sam Friend Band — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432516</link>
+<guid isPermaLink="false">1d8deb0fe8505bd7c7fd40b3c5ae6fc68e8ae245</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 3:00pm</description>
+<pubDate>Thu, 01 Jan 2026 15:00:00 +0000</pubDate>
+</item>
+<item>
+<title>The Lange/Woodis Band — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432551</link>
+<guid isPermaLink="false">e52d116dcf84746762e9ff8cf2b3408912f71ce1</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 6:00pm</description>
+<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Fritzel's All Star Band with Kevin Ray Clark — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432566</link>
+<guid isPermaLink="false">0c30041be3b492703c8760a7153af636fe79f753</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 9:00pm</description>
+<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Rik Slave’s Darklounge Ministries — Holy Diver</title>
 <link>https://www.wwoz.org/events/1428521</link>
 <guid isPermaLink="false">b79f91065d99e97ec8b8564a053ad1ac250c9310</guid>
@@ -209,6 +237,13 @@
 <guid isPermaLink="false">889d2d17c1c64348c57cb90e70b66a02ed5c50b0</guid>
 <description>Venue: NOLA Brewing | Date: Friday, January 1 | Time: 7:00pm</description>
 <pubDate>Thu, 01 Jan 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>And Then Came Humans — Old Point Bar</title>
+<link>https://www.wwoz.org/events/1433266</link>
+<guid isPermaLink="false">18fdfa3a656323d49d7f4976932185b085f51ab8</guid>
+<description>Venue: Old Point Bar | Date: Friday, January 1 | Time: 9:00pm</description>
+<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>

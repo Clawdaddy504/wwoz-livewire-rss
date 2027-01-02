@@ -1,8 +1,8 @@
 {
   "source": "wwoz",
   "source_url": "https://www.wwoz.org/calendar/livewire-music",
-  "generated_at": "2027-01-01T23:35:54.202386+00:00",
-  "count": 51,
+  "generated_at": "2027-01-02T06:09:29.397691+00:00",
+  "count": 56,
   "events": [
     {
       "id": "d63cb675b0736346016228c0585e60f9443ef6c4",
@@ -257,6 +257,54 @@
       "description": "Venue: Dos Jefes | Date: Friday, January 1 | Time: 9:00pm"
     },
     {
+      "id": "5fdbb82de5c9d2e000e8786e040b32bfafac6386",
+      "source": "wwoz",
+      "title": "Richard \"Piano\" Scott",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1432491",
+      "date_text": "Friday, January 1",
+      "time_text": "1:00pm",
+      "start": "2026-01-01T13:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 1:00pm"
+    },
+    {
+      "id": "1d8deb0fe8505bd7c7fd40b3c5ae6fc68e8ae245",
+      "source": "wwoz",
+      "title": "The Sam Friend Band",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1432516",
+      "date_text": "Friday, January 1",
+      "time_text": "3:00pm",
+      "start": "2026-01-01T15:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 3:00pm"
+    },
+    {
+      "id": "e52d116dcf84746762e9ff8cf2b3408912f71ce1",
+      "source": "wwoz",
+      "title": "The Lange/Woodis Band",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1432551",
+      "date_text": "Friday, January 1",
+      "time_text": "6:00pm",
+      "start": "2026-01-01T18:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 6:00pm"
+    },
+    {
+      "id": "0c30041be3b492703c8760a7153af636fe79f753",
+      "source": "wwoz",
+      "title": "Fritzel's All Star Band with Kevin Ray Clark",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1432566",
+      "date_text": "Friday, January 1",
+      "time_text": "9:00pm",
+      "start": "2026-01-01T21:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 9:00pm"
+    },
+    {
       "id": "b79f91065d99e97ec8b8564a053ad1ac250c9310",
       "source": "wwoz",
       "title": "Rik Slave\u2019s Darklounge Ministries",
@@ -351,6 +399,18 @@
       "time_text": "7:00pm",
       "start": "2026-01-01T19:00:00+00:00",
       "description": "Venue: NOLA Brewing | Date: Friday, January 1 | Time: 7:00pm"
+    },
+    {
+      "id": "18fdfa3a656323d49d7f4976932185b085f51ab8",
+      "source": "wwoz",
+      "title": "And Then Came Humans",
+      "venue": "Old Point Bar",
+      "venue_url": "https://www.wwoz.org/organizations/old-point-bar",
+      "event_url": "https://www.wwoz.org/events/1433266",
+      "date_text": "Friday, January 1",
+      "time_text": "9:00pm",
+      "start": "2026-01-01T21:00:00+00:00",
+      "description": "Venue: Old Point Bar | Date: Friday, January 1 | Time: 9:00pm"
     },
     {
       "id": "804c4960490f367d96b438a83461472496b0f25b",
