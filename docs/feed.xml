@@ -5,399 +5,539 @@
 <link>https://www.wwoz.org/calendar/livewire-music</link>
 <description>Unofficial RSS feed generated from the WWOZ Livewire Music Calendar page.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 02 Jan 2027 06:09:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 13:41:50 +0000</lastBuildDate>
 <generator>OpenClaw / wwoz_livewire_to_rss.py</generator>
 <item>
 <title>John Lisi &amp; Delta Funk — 21st Amendment</title>
-<link>https://www.wwoz.org/events/1427151</link>
-<guid isPermaLink="false">d63cb675b0736346016228c0585e60f9443ef6c4</guid>
-<description>Venue: 21st Amendment | Date: Friday, January 1 | Time: 3:00pm</description>
-<pubDate>Thu, 01 Jan 2026 15:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1427161</link>
+<guid isPermaLink="false">5979238c27a518049569d93b11845f43515ea51b</guid>
+<description>Venue: 21st Amendment | Date: Saturday, January 2 | Time: 3:00pm</description>
+<pubDate>Fri, 02 Jan 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Dr. Sick &amp; the Late Greats — 21st Amendment</title>
-<link>https://www.wwoz.org/events/1427156</link>
-<guid isPermaLink="false">dfcb1654ff71d913e77fb854d1344d630cba33c1</guid>
-<description>Venue: 21st Amendment | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<title>Naomie April &amp; the Nocturnes — 21st Amendment</title>
+<link>https://www.wwoz.org/events/1427166</link>
+<guid isPermaLink="false">c721c3e82d077eb679b16326d63081c160d19b1c</guid>
+<description>Venue: 21st Amendment | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>David Sigler — Bacchanal (OUTDOORS)</title>
-<link>https://www.wwoz.org/events/1428431</link>
-<guid isPermaLink="false">60de36a38487bd60234199cec1029d4b8749a767</guid>
-<description>Venue: Bacchanal (OUTDOORS) | Date: Friday, January 1 | Time: 1:00pm</description>
-<pubDate>Thu, 01 Jan 2026 13:00:00 +0000</pubDate>
+<title>And Then Came Humans — 30/90</title>
+<link>https://www.wwoz.org/events/1433336</link>
+<guid isPermaLink="false">a629ff147a963f1b6a45ce57315285d2b9488a81</guid>
+<description>Venue: 30/90 | Date: Saturday, January 2 | Time: 2:00pm</description>
+<pubDate>Fri, 02 Jan 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Willie Green III — Bacchanal (OUTDOORS)</title>
-<link>https://www.wwoz.org/events/1428436</link>
-<guid isPermaLink="false">554a8cc99a170c8c2813a00b0c4a2d9444575c6a</guid>
-<description>Venue: Bacchanal (OUTDOORS) | Date: Friday, January 1 | Time: 7:00pm</description>
-<pubDate>Thu, 01 Jan 2026 19:00:00 +0000</pubDate>
+<title>Quimbo Quimbumbia — 30/90</title>
+<link>https://www.wwoz.org/events/1433341</link>
+<guid isPermaLink="false">c494a9d6970171af3a1027193ce216de597d9408</guid>
+<description>Venue: 30/90 | Date: Saturday, January 2 | Time: 5:00pm</description>
+<pubDate>Fri, 02 Jan 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The New Orleans Rug Cutters — Bamboula's</title>
-<link>https://www.wwoz.org/events/1428256</link>
-<guid isPermaLink="false">c3e64199fadc48d9157740015053eda5b084c009</guid>
-<description>Venue: Bamboula's | Date: Friday, January 1 | Time: 11:00am</description>
-<pubDate>Thu, 01 Jan 2026 11:00:00 +0000</pubDate>
+<title>Big Mike &amp; The R&amp;B Kings — 30/90</title>
+<link>https://www.wwoz.org/events/1433346</link>
+<guid isPermaLink="false">383ff7f6b3965dd4660029f8e8c6a3fde4164d62</guid>
+<description>Venue: 30/90 | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Lyndsey Smith — Blue Nile</title>
-<link>https://www.wwoz.org/events/1428286</link>
-<guid isPermaLink="false">904e6ba801177b57d981c887a48055049133ba0e</guid>
-<description>Venue: Blue Nile | Date: Friday, January 1 | Time: 10:00pm</description>
-<pubDate>Thu, 01 Jan 2026 22:00:00 +0000</pubDate>
+<title>Bettis + 3rd Degree — 30/90</title>
+<link>https://www.wwoz.org/events/1433351</link>
+<guid isPermaLink="false">a23a8c138618ca4b7b68987c94c5a9f016963fef</guid>
+<description>Venue: 30/90 | Date: Saturday, January 2 | Time: 11:00pm</description>
+<pubDate>Fri, 02 Jan 2026 23:00:00 +0000</pubDate>
 </item>
 <item>
-<title>DJ WestBankRed — Blue Nile - Balcony Room</title>
-<link>https://www.wwoz.org/events/1428306</link>
-<guid isPermaLink="false">5e7ebaf029079273e8075c267ae3ccf2c0a09f83</guid>
-<description>Venue: Blue Nile - Balcony Room | Date: Friday, January 1 | Time: 10:00pm</description>
-<pubDate>Thu, 01 Jan 2026 22:00:00 +0000</pubDate>
+<title>Miles Berry — Bacchanal (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1428441</link>
+<guid isPermaLink="false">f871940fb18d25603c54b6e55e52fc0a78533ab0</guid>
+<description>Venue: Bacchanal (OUTDOORS) | Date: Saturday, January 2 | Time: 1:00pm</description>
+<pubDate>Fri, 02 Jan 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Kim In the Wind — BMC</title>
-<link>https://www.wwoz.org/events/1428811</link>
-<guid isPermaLink="false">54ae172169f8bfca4e54743d36a0f9a0cbf34b0c</guid>
-<description>Venue: BMC | Date: Friday, January 1 | Time: 7:00pm</description>
-<pubDate>Thu, 01 Jan 2026 19:00:00 +0000</pubDate>
+<title>Boma Bango — Bacchanal (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1428446</link>
+<guid isPermaLink="false">bee1d15ec42f818256b3f084dd42004d28c74b47</guid>
+<description>Venue: Bacchanal (OUTDOORS) | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Big Mike &amp; The R&amp;B Kings — BMC</title>
-<link>https://www.wwoz.org/events/1428816</link>
-<guid isPermaLink="false">9f094b9780cd9a4e2204201b433fbd76a522974b</guid>
-<description>Venue: BMC | Date: Friday, January 1 | Time: 10:00pm</description>
-<pubDate>Thu, 01 Jan 2026 22:00:00 +0000</pubDate>
+<title>Johnny Mastro &amp; Blue Midnight — Bamboula's</title>
+<link>https://www.wwoz.org/events/1425676</link>
+<guid isPermaLink="false">1de1696cb27950a1b945a36c09b65de1e47f4163</guid>
+<description>Venue: Bamboula's | Date: Saturday, January 2 | Time: 6:30pm</description>
+<pubDate>Fri, 02 Jan 2026 18:30:00 +0000</pubDate>
 </item>
 <item>
-<title>April Spain — Bourbon O Bar at The Bourbon Orleans Hotel</title>
-<link>https://www.wwoz.org/events/1429251</link>
-<guid isPermaLink="false">94a38fff2573d8a120f5a8bce924a00b458b6185</guid>
-<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Friday, January 1 | Time: 4:00pm</description>
-<pubDate>Thu, 01 Jan 2026 16:00:00 +0000</pubDate>
+<title>Oh Yeah! ft. Peter Harris, Ed Perkins, Wes "Warmdaddy" Anderson, Joe Ashlar, and Gerald Watkins — Bayou Bar at the Pontchartrain</title>
+<link>https://www.wwoz.org/events/1430916</link>
+<guid isPermaLink="false">adbd1dcfd4b022245aa6ac7cc5b95eff0d8a093f</guid>
+<description>Venue: Bayou Bar at the Pontchartrain | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Jonté Mayon — Bourbon O Bar at The Bourbon Orleans Hotel</title>
-<link>https://www.wwoz.org/events/1429256</link>
-<guid isPermaLink="false">e6fcbf1ea1fb7acf384f556c781e395d778cf3ca</guid>
-<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<title>Oh Yeah! ft. Peter Harris, Ed Perkins, Wes "Warmdaddy" Anderson, Joe Ashlar, and Gerald Watkins — Bayou Bar at the Pontchartrain</title>
+<link>https://www.wwoz.org/events/1430911</link>
+<guid isPermaLink="false">2f9be4cb5873c7eb5b42bfce6479321fb2a651c2</guid>
+<description>Venue: Bayou Bar at the Pontchartrain | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>The Caesar Brothers' Funkbox — Blue Nile</title>
+<link>https://www.wwoz.org/events/1433126</link>
+<guid isPermaLink="false">560a43f485a3adb59cbef93eac02323b9c9961a9</guid>
+<description>Venue: Blue Nile | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Afrobeat NOLA — Blue Nile</title>
+<link>https://www.wwoz.org/events/1433131</link>
+<guid isPermaLink="false">c73903ec70d33c2d4c81af9511646b01b1d050bf</guid>
+<description>Venue: Blue Nile | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Andre Lovett Band — BMC</title>
+<link>https://www.wwoz.org/events/1428821</link>
+<guid isPermaLink="false">9325c42c4fb21cc07c11673169e30662d97e4fe1</guid>
+<description>Venue: BMC | Date: Saturday, January 2 | Time: 4:00pm</description>
+<pubDate>Fri, 02 Jan 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Josh Benitez Band — BMC</title>
+<link>https://www.wwoz.org/events/1428826</link>
+<guid isPermaLink="false">0f0a7ba69cf0e37f0f08fb7ab09225fbc6e94005</guid>
+<description>Venue: BMC | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>R&amp;R Smokin' Foundation — BMC</title>
+<link>https://www.wwoz.org/events/1428831</link>
+<guid isPermaLink="false">2618abefc471156f060488c01ce2d57d8d386026</guid>
+<description>Venue: BMC | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Giselle Anguizola — Bourbon O Bar at The Bourbon Orleans Hotel</title>
+<link>https://www.wwoz.org/events/1429261</link>
+<guid isPermaLink="false">d9de119ce25e68b0e7b11ddcac89af7c4678bc28</guid>
+<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Saturday, January 2 | Time: 4:00pm</description>
+<pubDate>Fri, 02 Jan 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>The Blues Masters — Bourbon O Bar at The Bourbon Orleans Hotel</title>
+<link>https://www.wwoz.org/events/1429266</link>
+<guid isPermaLink="false">66c1d9b969160d780dcb64dd01a61f1f95ef772d</guid>
+<description>Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Nina Hungerland — Bourbon Street Drinkery</title>
-<link>https://www.wwoz.org/events/1430041</link>
-<guid isPermaLink="false">333967d29e3a0d850fb722e3d52827cfaa5091b3</guid>
-<description>Venue: Bourbon Street Drinkery | Date: Friday, January 1 | Time: 11:00am</description>
-<pubDate>Thu, 01 Jan 2026 11:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1430106</link>
+<guid isPermaLink="false">df974a2a627d27627e4c31b0cf2abc910e2af80d</guid>
+<description>Venue: Bourbon Street Drinkery | Date: Saturday, January 2 | Time: 11:00am</description>
+<pubDate>Fri, 02 Jan 2026 11:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Sciryn — Bourbon Street Drinkery</title>
+<link>https://www.wwoz.org/events/1430111</link>
+<guid isPermaLink="false">b46aff875d3aaf448ea1ac03c8a226c37410dd1e</guid>
+<description>Venue: Bourbon Street Drinkery | Date: Saturday, January 2 | Time: 2:30pm</description>
+<pubDate>Fri, 02 Jan 2026 14:30:00 +0000</pubDate>
 </item>
 <item>
 <title>Angelica Willey &amp; The Selection — Bourbon Street Drinkery</title>
-<link>https://www.wwoz.org/events/1430051</link>
-<guid isPermaLink="false">623c68a53b9f011154a0ed55dce9a7d2fa9f3529</guid>
-<description>Venue: Bourbon Street Drinkery | Date: Friday, January 1 | Time: 2:30pm</description>
-<pubDate>Thu, 01 Jan 2026 14:30:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1430181</link>
+<guid isPermaLink="false">1d1393e5cd000158b7945c8abdd56371cdeb7e6b</guid>
+<description>Venue: Bourbon Street Drinkery | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Hoz Effect — Bourbon Street Drinkery</title>
-<link>https://www.wwoz.org/events/1430066</link>
-<guid isPermaLink="false">55f176e13a2711df7d2058dbb0a1c59b8c2b9e61</guid>
-<description>Venue: Bourbon Street Drinkery | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<title>Mr. Chris &amp; The Blue House Band — Broadside (Indoor Pavilion)</title>
+<link>https://www.wwoz.org/events/1427876</link>
+<guid isPermaLink="false">00117d7455b0a3f9b858dcb39b4f18858e71c448</guid>
+<description>Venue: Broadside (Indoor Pavilion) | Date: Saturday, January 2 | Time: 4:00pm</description>
+<pubDate>Fri, 02 Jan 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Desert Nudes — Broadside (Indoor Pavilion)</title>
-<link>https://www.wwoz.org/events/1428201</link>
-<guid isPermaLink="false">00d7ba504985b2890a0ced964fe28335413f543b</guid>
-<description>Venue: Broadside (Indoor Pavilion) | Date: Friday, January 1 | Time: 3:00pm</description>
-<pubDate>Thu, 01 Jan 2026 15:00:00 +0000</pubDate>
+<title>Creole String Beans — Broadside (Outdoor Stage)</title>
+<link>https://www.wwoz.org/events/1428206</link>
+<guid isPermaLink="false">520c0a66645e6c0069dabf2051b07f6636e6148e</guid>
+<description>Venue: Broadside (Outdoor Stage) | Date: Saturday, January 2 | Time: 3:00pm</description>
+<pubDate>Fri, 02 Jan 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Orphaned In Storyville — Café Negril</title>
-<link>https://www.wwoz.org/events/1431121</link>
-<guid isPermaLink="false">888fb0ba6f4366c0a9b92aca91600e6023a9cd78</guid>
-<description>Venue: Café Negril | Date: Friday, January 1 | Time: 2:30pm</description>
-<pubDate>Thu, 01 Jan 2026 14:30:00 +0000</pubDate>
+<title>Bobby Rush — Chickie Wah Wah</title>
+<link>https://www.wwoz.org/events/1433256</link>
+<guid isPermaLink="false">a7d07dc0b3e5c78f92a533569180fc78c7ab05b2</guid>
+<description>Venue: Chickie Wah Wah | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Ricky Knight Jazz Quartet — Crescent City Brewhouse</title>
-<link>https://www.wwoz.org/events/1428376</link>
-<guid isPermaLink="false">1091ee89014adfd1b052367a05c73977347ac19b</guid>
-<description>Venue: Crescent City Brewhouse | Date: Friday, January 1 | Time: 6:00pm</description>
-<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+<title>Christian Coleman — Community Farmers Market - Marigny (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1427671</link>
+<guid isPermaLink="false">3f0ed5ae45344aadb7c42ebb21b6ad34ce5da0fb</guid>
+<description>Venue: Community Farmers Market - Marigny (OUTDOORS) | Date: Saturday, January 2 | Time: 12:00pm</description>
+<pubDate>Fri, 02 Jan 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Michael Watson &amp; the Alchemy — d.b.a.</title>
-<link>https://www.wwoz.org/events/1428501</link>
-<guid isPermaLink="false">c58f8b3bb356bc31d0c5e1cde8dc1f1858465a69</guid>
-<description>Venue: d.b.a. | Date: Friday, January 1 | Time: 6:00pm</description>
-<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+<title>Delta Slim &amp; the Diamondbacks — Constantinople Stage (OUTDOORS)</title>
+<link>https://www.wwoz.org/events/1428281</link>
+<guid isPermaLink="false">ad5e6dd81d6b56c0ee255802286081c50b78bdd2</guid>
+<description>Venue: Constantinople Stage (OUTDOORS) | Date: Saturday, January 2 | Time: 3:00pm</description>
+<pubDate>Fri, 02 Jan 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Soul Rebels — d.b.a.</title>
-<link>https://www.wwoz.org/events/1428506</link>
-<guid isPermaLink="false">11ab0309a4a5f3f8dcab66ea317c8e179eb3e924</guid>
-<description>Venue: d.b.a. | Date: Friday, January 1 | Time: 10:00pm</description>
-<pubDate>Thu, 01 Jan 2026 22:00:00 +0000</pubDate>
+<title>Gene’s Mini Music Machine — Crescent City Brewhouse</title>
+<link>https://www.wwoz.org/events/1428381</link>
+<guid isPermaLink="false">8ebf064441edcd9db46798efe6fab4eab5eed723</guid>
+<description>Venue: Crescent City Brewhouse | Date: Saturday, January 2 | Time: 12:00pm</description>
+<pubDate>Fri, 02 Jan 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Andrew Salow Jazz Quartet — Crescent City Brewhouse</title>
+<link>https://www.wwoz.org/events/1428386</link>
+<guid isPermaLink="false">4e99bbcdc2f3f00f825b9d6babfcb39459e2f75a</guid>
+<description>Venue: Crescent City Brewhouse | Date: Saturday, January 2 | Time: 6:00pm</description>
+<pubDate>Fri, 02 Jan 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Jeremy Davenport — Davenport Lounge at The Ritz-Carlton</title>
-<link>https://www.wwoz.org/events/1432266</link>
-<guid isPermaLink="false">a39750d2cb2ee950679bb042778dc5dae0eed913</guid>
-<description>Venue: Davenport Lounge at The Ritz-Carlton | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1432291</link>
+<guid isPermaLink="false">a565692d6707b0a830254b6079fb0aa21c4fe018</guid>
+<description>Venue: Davenport Lounge at The Ritz-Carlton | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Mr. Kohl — Dos Jefes</title>
-<link>https://www.wwoz.org/events/1427701</link>
-<guid isPermaLink="false">d86168f9e861392447a5f7c69fea41bfc68daf9a</guid>
-<description>Venue: Dos Jefes | Date: Friday, January 1 | Time: 9:00pm</description>
-<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+<title>The Joe Krown Trio — Dos Jefes</title>
+<link>https://www.wwoz.org/events/1417126</link>
+<guid isPermaLink="false">b9d9d4d538dcab6487e68f8ff811a13d6ec21be1</guid>
+<description>Venue: Dos Jefes | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Richard "Piano" Scott — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1432491</link>
-<guid isPermaLink="false">5fdbb82de5c9d2e000e8786e040b32bfafac6386</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 1:00pm</description>
-<pubDate>Thu, 01 Jan 2026 13:00:00 +0000</pubDate>
+<title>Matt Wilson &amp; the Sinking City — Double Dealer at the Orpheum Theater</title>
+<link>https://www.wwoz.org/events/1417266</link>
+<guid isPermaLink="false">df2ccbdff9849ce232d2404136bc27cb21e640c5</guid>
+<description>Venue: Double Dealer at the Orpheum Theater | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Sam Friend Band — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1432516</link>
-<guid isPermaLink="false">1d8deb0fe8505bd7c7fd40b3c5ae6fc68e8ae245</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 3:00pm</description>
-<pubDate>Thu, 01 Jan 2026 15:00:00 +0000</pubDate>
+<title>The Steve DeTroy Band — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432591</link>
+<guid isPermaLink="false">be55f9e045e22cf22a3baac8dcea60be997187e9</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Saturday, January 2 | Time: 1:00pm</description>
+<pubDate>Fri, 02 Jan 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Lange/Woodis Band — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1432551</link>
-<guid isPermaLink="false">e52d116dcf84746762e9ff8cf2b3408912f71ce1</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 6:00pm</description>
-<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+<title>Bourbon Matinee Jazz Band with Chuck Brackman — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432611</link>
+<guid isPermaLink="false">bd48c4b67028506a46f0034e5156c990046e6c71</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Saturday, January 2 | Time: 5:00pm</description>
+<pubDate>Fri, 02 Jan 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Fritzel's All Star Band with Kevin Ray Clark — Fritzel's Jazz Club</title>
-<link>https://www.wwoz.org/events/1432566</link>
-<guid isPermaLink="false">0c30041be3b492703c8760a7153af636fe79f753</guid>
-<description>Venue: Fritzel's Jazz Club | Date: Friday, January 1 | Time: 9:00pm</description>
-<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+<title>Fritzel's All Star Band with Jamil Sharif — Fritzel's Jazz Club</title>
+<link>https://www.wwoz.org/events/1432636</link>
+<guid isPermaLink="false">e76e5c110f392e0873f5f498ff1d1b19f4027e3e</guid>
+<description>Venue: Fritzel's Jazz Club | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Rik Slave’s Darklounge Ministries — Holy Diver</title>
-<link>https://www.wwoz.org/events/1428521</link>
-<guid isPermaLink="false">b79f91065d99e97ec8b8564a053ad1ac250c9310</guid>
-<description>Venue: Holy Diver | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<title>Y2k Heavy: 1 Year Forward, 20 Years Back featuring Vanglorious — Gasa Gasa</title>
+<link>https://www.wwoz.org/events/1422201</link>
+<guid isPermaLink="false">b81987aa93001b3a17fff9cc9106cc4546f855e6</guid>
+<description>Venue: Gasa Gasa | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Marty Peters &amp; the Party Meters — Land of Dreams</title>
-<link>https://www.wwoz.org/events/1431491</link>
-<guid isPermaLink="false">d5df6c92885423be338fcb351b02e48f24cce85c</guid>
-<description>Venue: Land of Dreams | Date: Friday, January 1 | Time: 9:00pm</description>
-<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+<title>Marcus Machado &amp; the Power of Soul with Special Guest Juma Sultan — Good Measure at The Barnett</title>
+<link>https://www.wwoz.org/events/1418771</link>
+<guid isPermaLink="false">e8a95b11672cb213dd15068c5c21d3e6320b510b</guid>
+<description>Venue: Good Measure at The Barnett | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Strange Roux — Le Bon Temps Roulé</title>
-<link>https://www.wwoz.org/events/1425071</link>
-<guid isPermaLink="false">bc97c4abcdcdc0404400e134b06a5fa257a4bc89</guid>
-<description>Venue: Le Bon Temps Roulé | Date: Friday, January 1 | Time: 11:00pm</description>
-<pubDate>Thu, 01 Jan 2026 23:00:00 +0000</pubDate>
+<title>Kermit Ruffins &amp; The BBQ Swingers — Kermit's Tremé Mother-in-Law Lounge</title>
+<link>https://www.wwoz.org/events/1431416</link>
+<guid isPermaLink="false">3cf66978b4244b2fa16307b627d3a58afb9397f2</guid>
+<description>Venue: Kermit's Tremé Mother-in-Law Lounge | Date: Saturday, January 2 | Time: 6:00pm</description>
+<pubDate>Fri, 02 Jan 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Kid Chocolate &amp; the Free P.O.C. Trio — Mahogany Jazz Hall</title>
-<link>https://www.wwoz.org/events/1429561</link>
-<guid isPermaLink="false">1436e5bb641527ca16632b116e12306e0b9dac64</guid>
-<description>Venue: Mahogany Jazz Hall | Date: Friday, January 1 | Time: 3:00pm</description>
-<pubDate>Thu, 01 Jan 2026 15:00:00 +0000</pubDate>
+<title>Patrick Cooper — Kerry Irish Pub</title>
+<link>https://www.wwoz.org/events/1426951</link>
+<guid isPermaLink="false">f13e3a03c47c448abe1a3f1c21bd575cdabb645b</guid>
+<description>Venue: Kerry Irish Pub | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Leroy Jones &amp; Paul Longstreth — Mahogany Jazz Hall</title>
-<link>https://www.wwoz.org/events/1429576</link>
-<guid isPermaLink="false">322ece0a3edcf3534dc5c325744bff27fab60184</guid>
-<description>Venue: Mahogany Jazz Hall | Date: Friday, January 1 | Time: 7:00pm</description>
-<pubDate>Thu, 01 Jan 2026 19:00:00 +0000</pubDate>
+<title>Todd Yannacone — Land of Dreams</title>
+<link>https://www.wwoz.org/events/1431516</link>
+<guid isPermaLink="false">ac04c40a24578e0330709ebc99ae5bba78a5a3b1</guid>
+<description>Venue: Land of Dreams | Date: Saturday, January 2 | Time: 1:00pm</description>
+<pubDate>Fri, 02 Jan 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Mahogany Hall Jazz Band ft. Mike Fulton with Midnight Burlesque — Mahogany Jazz Hall</title>
-<link>https://www.wwoz.org/events/1429581</link>
-<guid isPermaLink="false">6888da58f48bc6b8c0bb8ebad60159c215bc31eb</guid>
-<description>Venue: Mahogany Jazz Hall | Date: Friday, January 1 | Time: 9:30pm</description>
-<pubDate>Thu, 01 Jan 2026 21:30:00 +0000</pubDate>
+<title>Alexey Martí Havana Night — Land of Dreams</title>
+<link>https://www.wwoz.org/events/1431666</link>
+<guid isPermaLink="false">9f4eb50756e5ed54ea54f81a8a64dea3dba04da8</guid>
+<description>Venue: Land of Dreams | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>John Lisi &amp; Delta Funk — May Baily's Place</title>
-<link>https://www.wwoz.org/events/1428741</link>
-<guid isPermaLink="false">3ea30b2f17af99f62c04654e83c8b67aabf0bb5f</guid>
-<description>Venue: May Baily's Place | Date: Friday, January 1 | Time: 8:30pm</description>
-<pubDate>Thu, 01 Jan 2026 20:30:00 +0000</pubDate>
+<title>Marc Stone — Le Bon Temps Roulé</title>
+<link>https://www.wwoz.org/events/1425076</link>
+<guid isPermaLink="false">6e57108058436f0c32762d74985e88c38111a314</guid>
+<description>Venue: Le Bon Temps Roulé | Date: Saturday, January 2 | Time: 11:00pm</description>
+<pubDate>Fri, 02 Jan 2026 23:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Arséne Delay &amp; Charlie Wooton — NOLA Brewing</title>
-<link>https://www.wwoz.org/events/1427616</link>
-<guid isPermaLink="false">889d2d17c1c64348c57cb90e70b66a02ed5c50b0</guid>
-<description>Venue: NOLA Brewing | Date: Friday, January 1 | Time: 7:00pm</description>
-<pubDate>Thu, 01 Jan 2026 19:00:00 +0000</pubDate>
+<title>Stephen Walker N'em — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1429606</link>
+<guid isPermaLink="false">15e5e631d9030c1b04e4aa636962092c74273a74</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Saturday, January 2 | Time: 3:00pm</description>
+<pubDate>Fri, 02 Jan 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>And Then Came Humans — Old Point Bar</title>
-<link>https://www.wwoz.org/events/1433266</link>
-<guid isPermaLink="false">18fdfa3a656323d49d7f4976932185b085f51ab8</guid>
-<description>Venue: Old Point Bar | Date: Friday, January 1 | Time: 9:00pm</description>
-<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+<title>Gerald French Trio — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1429631</link>
+<guid isPermaLink="false">ccee9f5aea75b5e9ba279f8ec8845bb65745342b</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1426141</link>
-<guid isPermaLink="false">804c4960490f367d96b438a83461472496b0f25b</guid>
-<description>Venue: Preservation Hall | Date: Friday, January 1 | Time: 2:30pm</description>
-<pubDate>Thu, 01 Jan 2026 14:30:00 +0000</pubDate>
+<title>Mahogany Hall Jazz Band ft. Tom Fischer with Midnight Burlesque — Mahogany Jazz Hall</title>
+<link>https://www.wwoz.org/events/1429656</link>
+<guid isPermaLink="false">18c8e53b07a690292f95c39db0abc411e250b520</guid>
+<description>Venue: Mahogany Jazz Hall | Date: Saturday, January 2 | Time: 9:30pm</description>
+<pubDate>Fri, 02 Jan 2026 21:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Doyle Cooper — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1426131</link>
-<guid isPermaLink="false">69aa8d83269af0eeca1b648c96dde4d843447dda</guid>
-<description>Venue: Preservation Hall | Date: Friday, January 1 | Time: 3:45pm</description>
-<pubDate>Thu, 01 Jan 2026 15:45:00 +0000</pubDate>
+<title>Danny Rubio &amp; the Catahoula Music Company ft. Mike Fulton — Maison Bourbon Jazz Club</title>
+<link>https://www.wwoz.org/events/1429171</link>
+<guid isPermaLink="false">fab1e9b9b62b4589d66fdc9004a9564c46e90886</guid>
+<description>Venue: Maison Bourbon Jazz Club | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1426291</link>
-<guid isPermaLink="false">39fd301c0a6e43aed6beefb4c6021fa9c8b38ee7</guid>
-<description>Venue: Preservation Hall | Date: Friday, January 1 | Time: 5:00pm</description>
-<pubDate>Thu, 01 Jan 2026 17:00:00 +0000</pubDate>
+<title>Bullseye Brass Band — Maple Leaf</title>
+<link>https://www.wwoz.org/events/1418571</link>
+<guid isPermaLink="false">f7bbd1bf4b275ee3c64aca5ce8c0c2f3c2517c55</guid>
+<description>Venue: Maple Leaf | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1426316</link>
-<guid isPermaLink="false">d14e00b17ac22c2e06a08223ecbb043275eb64ab</guid>
-<description>Venue: Preservation Hall | Date: Friday, January 1 | Time: 6:15pm</description>
-<pubDate>Thu, 01 Jan 2026 18:15:00 +0000</pubDate>
+<title>Billy Iuso — Maple Leaf</title>
+<link>https://www.wwoz.org/events/1424496</link>
+<guid isPermaLink="false">3b3a64309954d7cfa228fce99ab25801130181f1</guid>
+<description>Venue: Maple Leaf | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1426341</link>
-<guid isPermaLink="false">2c81bb4fbf89d2c4864b0b03794630fe99d870d8</guid>
-<description>Venue: Preservation Hall | Date: Friday, January 1 | Time: 7:30pm</description>
-<pubDate>Thu, 01 Jan 2026 19:30:00 +0000</pubDate>
+<title>Silver Lining Serenaders — May Baily's Place</title>
+<link>https://www.wwoz.org/events/1428746</link>
+<guid isPermaLink="false">981ebc8ea59f60cb008d9e6ce3cdfb0e26267268</guid>
+<description>Venue: May Baily's Place | Date: Saturday, January 2 | Time: 8:30pm</description>
+<pubDate>Fri, 02 Jan 2026 20:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Preservation All-Stars ft. Mark Braud — Preservation Hall</title>
-<link>https://www.wwoz.org/events/1426366</link>
-<guid isPermaLink="false">8f7130f07f86f1f038ff6979a4bffdb84cb96cb2</guid>
-<description>Venue: Preservation Hall | Date: Friday, January 1 | Time: 8:45pm</description>
-<pubDate>Thu, 01 Jan 2026 20:45:00 +0000</pubDate>
+<title>Drum Circle with Tim Brown, II — New Orleans Jazz National Historical Park</title>
+<link>https://www.wwoz.org/events/1427401</link>
+<guid isPermaLink="false">d3bdfc8eae976f7b86cc558a28644e9021dd499e</guid>
+<description>Venue: New Orleans Jazz National Historical Park | Date: Saturday, January 2 | Time: 10:30am</description>
+<pubDate>Fri, 02 Jan 2026 10:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Noche De Perreo ft. DJs Siisko &amp; Klitz — Rabbit Hole, The</title>
-<link>https://www.wwoz.org/events/1424681</link>
-<guid isPermaLink="false">ed5e7ea09d5dc0d379ddb098955bf5dd893988f0</guid>
-<description>Venue: Rabbit Hole, The | Date: Friday, January 1 | Time: 10:00pm</description>
-<pubDate>Thu, 01 Jan 2026 22:00:00 +0000</pubDate>
+<title>Christian Winther Quartet — New Orleans Jazz National Historical Park</title>
+<link>https://www.wwoz.org/events/1427416</link>
+<guid isPermaLink="false">b8c0f360938317a041020c952724dd72cb535770</guid>
+<description>Venue: New Orleans Jazz National Historical Park | Date: Saturday, January 2 | Time: 3:00pm</description>
+<pubDate>Fri, 02 Jan 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Marcus Machado &amp; the Power of Soul with Special Guest Juma Sultan — Ruby's Roadhouse</title>
-<link>https://www.wwoz.org/events/1424131</link>
-<guid isPermaLink="false">e2295d76d4b087dd5391a125f376961c6a42d7c0</guid>
-<description>Venue: Ruby's Roadhouse | Date: Friday, January 1 | Time: 9:00pm</description>
-<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+<title>The Zips — NOLA Brewing</title>
+<link>https://www.wwoz.org/events/1427621</link>
+<guid isPermaLink="false">b49651c45fd7f2b2f46fc51d7e84dae727038aeb</guid>
+<description>Venue: NOLA Brewing | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Una Noche de Música Latina con La Tran-K — Saturn Bar</title>
-<link>https://www.wwoz.org/events/1414101</link>
-<guid isPermaLink="false">ff1d318168bbb6ba16112c51b9617dbc1ad0cdf6</guid>
-<description>Venue: Saturn Bar | Date: Friday, January 1 | Time: 10:00pm</description>
-<pubDate>Thu, 01 Jan 2026 22:00:00 +0000</pubDate>
+<title>Half Raccoon + Bright Cloud + Well Dressed — Okay Bar</title>
+<link>https://www.wwoz.org/events/1424216</link>
+<guid isPermaLink="false">29ed8156e11a5295ea359760abd14785f80bc729</guid>
+<description>Venue: Okay Bar | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>The Living Room: A Songwriter Showcase ft. Paul Faith — Skeeta Hawk Brewing</title>
-<link>https://www.wwoz.org/events/1402696</link>
-<guid isPermaLink="false">95daeee0fe4aef567f5a1f390679238811931eef</guid>
-<description>Venue: Skeeta Hawk Brewing | Date: Friday, January 1 | Time: 6:00pm</description>
-<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+<title>Coleman Akins — Old Point Bar</title>
+<link>https://www.wwoz.org/events/1433271</link>
+<guid isPermaLink="false">19ef3ada8a0f49d8b95b0ecbf1ee8f6fb8317f2f</guid>
+<description>Venue: Old Point Bar | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Victor Goines Quartet — Snug Harbor</title>
-<link>https://www.wwoz.org/events/1421031</link>
-<guid isPermaLink="false">300bc17132c441eb52a2e0800bd2d163bb0e70c2</guid>
-<description>Venue: Snug Harbor | Date: Friday, January 1 | Time: 7:00pm</description>
-<pubDate>Thu, 01 Jan 2026 19:00:00 +0000</pubDate>
+<title>Jenn Howard — Paulie's</title>
+<link>https://www.wwoz.org/events/1427911</link>
+<guid isPermaLink="false">a4ee7e43b682239ee4988064595acaf25b2c184f</guid>
+<description>Venue: Paulie's | Date: Saturday, January 2 | Time: 11:30am</description>
+<pubDate>Fri, 02 Jan 2026 11:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Victor Goines Quartet — Snug Harbor</title>
-<link>https://www.wwoz.org/events/1421036</link>
-<guid isPermaLink="false">81ec0ce700878ffab51e3eb578dadc949f18ab3f</guid>
-<description>Venue: Snug Harbor | Date: Friday, January 1 | Time: 9:00pm</description>
-<pubDate>Thu, 01 Jan 2026 21:00:00 +0000</pubDate>
+<title>Wendell Brunious &amp; the Preservation Legacy Band — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1426171</link>
+<guid isPermaLink="false">6a07773673cf86e7aef0a0e74413e1f56a3805ef</guid>
+<description>Venue: Preservation Hall | Date: Saturday, January 2 | Time: 2:30pm</description>
+<pubDate>Fri, 02 Jan 2026 14:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Paradise Jazz Band — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1431131</link>
-<guid isPermaLink="false">cd4431722206a2f0a0c7951469df788fcf8e4e22</guid>
-<description>Venue: Spotted Cat | Date: Friday, January 1 | Time: 2:00pm</description>
-<pubDate>Thu, 01 Jan 2026 14:00:00 +0000</pubDate>
+<title>Wendell Brunious &amp; the Preservation Legacy Band — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1426176</link>
+<guid isPermaLink="false">054d3fb92400425d1e071f2c1e97d820e8deaa65</guid>
+<description>Venue: Preservation Hall | Date: Saturday, January 2 | Time: 3:45pm</description>
+<pubDate>Fri, 02 Jan 2026 15:45:00 +0000</pubDate>
 </item>
 <item>
-<title>The New Orleans Cottonmouth Kings — Spotted Cat</title>
-<link>https://www.wwoz.org/events/1431136</link>
-<guid isPermaLink="false">98c25e3dc8f8e3f0cce2260a1071fe97b82841b9</guid>
-<description>Venue: Spotted Cat | Date: Friday, January 1 | Time: 6:00pm</description>
-<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+<title>Preservation All-Stars ft. Shannon Powell — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1426391</link>
+<guid isPermaLink="false">57dc4c6ad881546936e462396c63faf20f00e3dc</guid>
+<description>Venue: Preservation Hall | Date: Saturday, January 2 | Time: 5:00pm</description>
+<pubDate>Fri, 02 Jan 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Preservation All-Stars ft. Shannon Powell — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1426416</link>
+<guid isPermaLink="false">3550022171f1486bf344274f02f9cb6fd80e34a8</guid>
+<description>Venue: Preservation Hall | Date: Saturday, January 2 | Time: 6:15pm</description>
+<pubDate>Fri, 02 Jan 2026 18:15:00 +0000</pubDate>
+</item>
+<item>
+<title>Preservation All-Stars ft. Shannon Powell — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1426441</link>
+<guid isPermaLink="false">ab8532ed32f743dca8dc95174911c92cca3c86db</guid>
+<description>Venue: Preservation Hall | Date: Saturday, January 2 | Time: 7:30pm</description>
+<pubDate>Fri, 02 Jan 2026 19:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Preservation All-Stars ft. Shannon Powell — Preservation Hall</title>
+<link>https://www.wwoz.org/events/1426466</link>
+<guid isPermaLink="false">03ba65bb5688a368b335a45a8a5b38521eebb0cb</guid>
+<description>Venue: Preservation Hall | Date: Saturday, January 2 | Time: 8:45pm</description>
+<pubDate>Fri, 02 Jan 2026 20:45:00 +0000</pubDate>
+</item>
+<item>
+<title>The Rabbit Hole Turns 5 | Anniversary Party ft. DJs Will Clarke, Dr. Romance, Tchoupo &amp; More! — Rabbit Hole, The</title>
+<link>https://www.wwoz.org/events/1424686</link>
+<guid isPermaLink="false">78a74c8e67aa3bcdd8d64adf0799d5b3215be8cb</guid>
+<description>Venue: Rabbit Hole, The | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Adam Pearce — Rivershack Kenner</title>
+<link>https://www.wwoz.org/events/1429971</link>
+<guid isPermaLink="false">1487538fdedef0896be76a9aebf8258072d2486d</guid>
+<description>Venue: Rivershack Kenner | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>BAAB with GGOLLDD — Siberia</title>
+<link>https://www.wwoz.org/events/1424576</link>
+<guid isPermaLink="false">3f20e1540b759e06729169538a158f39220be156</guid>
+<description>Venue: Siberia | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Paul Sanchez — Snug Harbor</title>
+<link>https://www.wwoz.org/events/1428041</link>
+<guid isPermaLink="false">dfb2ef2ee588ef7e47e5b38a02055cd4520b5412</guid>
+<description>Venue: Snug Harbor | Date: Saturday, January 2 | Time: 4:00pm</description>
+<pubDate>Fri, 02 Jan 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Mahmoud Chouki: New World Ensemble — Snug Harbor</title>
+<link>https://www.wwoz.org/events/1428061</link>
+<guid isPermaLink="false">02d4988727385804f5f69f74d250c8c144772006</guid>
+<description>Venue: Snug Harbor | Date: Saturday, January 2 | Time: 7:00pm</description>
+<pubDate>Fri, 02 Jan 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Mahmoud Chouki: New World Ensemble — Snug Harbor</title>
+<link>https://www.wwoz.org/events/1428066</link>
+<guid isPermaLink="false">ec4f96b7ca85b702f0e8f4a8a42b0d996b7d4ff5</guid>
+<description>Venue: Snug Harbor | Date: Saturday, January 2 | Time: 9:00pm</description>
+<pubDate>Fri, 02 Jan 2026 21:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Tyler Twerk Thomson — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1431141</link>
+<guid isPermaLink="false">1f38f3826ac4fe3490270ade82e50df1eb04089f</guid>
+<description>Venue: Spotted Cat | Date: Saturday, January 2 | Time: 2:00pm</description>
+<pubDate>Fri, 02 Jan 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Panorama Jazz Band — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1431146</link>
+<guid isPermaLink="false">38c5a34bc6db544fd2179153d51afb0eefec72d2</guid>
+<description>Venue: Spotted Cat | Date: Saturday, January 2 | Time: 6:00pm</description>
+<pubDate>Fri, 02 Jan 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Kid Chocolate &amp; the Free P.O.C. — Spotted Cat</title>
+<link>https://www.wwoz.org/events/1431151</link>
+<guid isPermaLink="false">c4399779104f4147022728497fd35cfdd76e719b</guid>
+<description>Venue: Spotted Cat | Date: Saturday, January 2 | Time: 10:00pm</description>
+<pubDate>Fri, 02 Jan 2026 22:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Steamboat Stompers — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1431801</link>
-<guid isPermaLink="false">124f1f8da7fd3ffec12d2f0ee914424996e8c5ec</guid>
-<description>Venue: Steamboat Natchez | Date: Friday, January 1 | Time: 11:00am</description>
-<pubDate>Thu, 01 Jan 2026 11:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1431826</link>
+<guid isPermaLink="false">f965bc972f4a5e7925adb009e765bec86abb8b5c</guid>
+<description>Venue: Steamboat Natchez | Date: Saturday, January 2 | Time: 11:00am</description>
+<pubDate>Fri, 02 Jan 2026 11:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Steamboat Stompers — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1431956</link>
-<guid isPermaLink="false">bd18ac204c839afce366d147768d148d7599038c</guid>
-<description>Venue: Steamboat Natchez | Date: Friday, January 1 | Time: 2:00pm</description>
-<pubDate>Thu, 01 Jan 2026 14:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1431981</link>
+<guid isPermaLink="false">6895d1fda7faf25db176bb84aa1e922576696680</guid>
+<description>Venue: Steamboat Natchez | Date: Saturday, January 2 | Time: 2:00pm</description>
+<pubDate>Fri, 02 Jan 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Dukes of Dixieland — Steamboat Natchez</title>
-<link>https://www.wwoz.org/events/1432111</link>
-<guid isPermaLink="false">7a80b847d5d3fe09dc0adc6bc356e3c6170c1a76</guid>
-<description>Venue: Steamboat Natchez | Date: Friday, January 1 | Time: 6:00pm</description>
-<pubDate>Thu, 01 Jan 2026 18:00:00 +0000</pubDate>
+<link>https://www.wwoz.org/events/1432136</link>
+<guid isPermaLink="false">98d4b17680825a2ec3e382ca9fc377e1dc312693</guid>
+<description>Venue: Steamboat Natchez | Date: Saturday, January 2 | Time: 6:00pm</description>
+<pubDate>Fri, 02 Jan 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Cancion Franklin — Studio 544</title>
-<link>https://www.wwoz.org/events/1428031</link>
-<guid isPermaLink="false">b41dd49b9a99a8e71b0e9dd00126a59584a8f314</guid>
-<description>Venue: Studio 544 | Date: Friday, January 1 | Time: 11:00am</description>
-<pubDate>Thu, 01 Jan 2026 11:00:00 +0000</pubDate>
+<title>Sam Forshey — Studio 544</title>
+<link>https://www.wwoz.org/events/1430206</link>
+<guid isPermaLink="false">2fc231bff7d752f9481ef40605bcd7a325b5a364</guid>
+<description>Venue: Studio 544 | Date: Saturday, January 2 | Time: 11:00am</description>
+<pubDate>Fri, 02 Jan 2026 11:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Harley Talbot — Studio 544</title>
-<link>https://www.wwoz.org/events/1428036</link>
-<guid isPermaLink="false">3e763d82b01bc769683345a5bae6d1d1607f4924</guid>
-<description>Venue: Studio 544 | Date: Friday, January 1 | Time: 2:30pm</description>
-<pubDate>Thu, 01 Jan 2026 14:30:00 +0000</pubDate>
+<title>Sam Forshey — Studio 544</title>
+<link>https://www.wwoz.org/events/1430226</link>
+<guid isPermaLink="false">02758727bd2bfd1fc14f690e32aaa6b4fbb338dd</guid>
+<description>Venue: Studio 544 | Date: Saturday, January 2 | Time: 2:30pm</description>
+<pubDate>Fri, 02 Jan 2026 14:30:00 +0000</pubDate>
 </item>
 <item>
-<title>The Gabe Stillman Band — Studio 544</title>
-<link>https://www.wwoz.org/events/1427891</link>
-<guid isPermaLink="false">b3f2fb5f16dc2b0ee027025d9c48e9a10882fbd8</guid>
-<description>Venue: Studio 544 | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<title>The Hoz Effect — Studio 544</title>
+<link>https://www.wwoz.org/events/1430231</link>
+<guid isPermaLink="false">365aae677a55a63cb322eca723c3b5f3ba7c0110</guid>
+<description>Venue: Studio 544 | Date: Saturday, January 2 | Time: 8:00pm</description>
+<pubDate>Fri, 02 Jan 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Bad Penny Pleasuremakers — Three Muses</title>
-<link>https://www.wwoz.org/events/1428221</link>
-<guid isPermaLink="false">ccced4b8b476ce33c2450f3e2a292401a251e5e1</guid>
-<description>Venue: Three Muses | Date: Friday, January 1 | Time: 7:30pm</description>
-<pubDate>Thu, 01 Jan 2026 19:30:00 +0000</pubDate>
-</item>
-<item>
-<title>Tuba Skinny + The New Orleans Jazz Vipers — Vaughan's Lounge</title>
-<link>https://www.wwoz.org/events/1421941</link>
-<guid isPermaLink="false">1923b6547faaf734600c1f41c89befbb37ad7954</guid>
-<description>Venue: Vaughan's Lounge | Date: Friday, January 1 | Time: 8:00pm</description>
-<pubDate>Thu, 01 Jan 2026 20:00:00 +0000</pubDate>
+<title>Johanna Rose — Three Muses</title>
+<link>https://www.wwoz.org/events/1428226</link>
+<guid isPermaLink="false">5e49e30104d5553acc32f91115cbbaec23b85667</guid>
+<description>Venue: Three Muses | Date: Saturday, January 2 | Time: 7:30pm</description>
+<pubDate>Fri, 02 Jan 2026 19:30:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
